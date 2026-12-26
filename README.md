@@ -39,6 +39,7 @@ The hotels by name, with booking links and an email alert for new rooms: [where 
 
 - **Totality**: Spain's Instituto Geografico Nacional, table of local circumstances per municipality (eclipses.ign.es), read on 23 December 2026. Times are Spanish local time. Seconds of totality are the difference between the two times.
 - **Rooms**: Booking.com as an ordinary visitor sees it, two adults, one room, 1 to 3 August 2027, hotel filter on. Only hotels in the town itself are counted. A hotel that shows no room is not always full: some have not put these nights on sale yet.
+- Open data on parking, breakfast, dogs, lifts, wheelchair rooms and 36 winter 2027 ski & spa towns for 2,036 small European hotels (CSV, CC BY 4.0, Zenodo DOI 10.5281/zenodo.25645396): https://founden-bot.github.io/small-hotels-europe-open-data/
 
 `towns.csv` holds the same table. The rooms are read again about every two weeks.
 
