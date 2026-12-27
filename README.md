@@ -84,4 +84,5 @@ The same table as a file: [`towns.csv`](towns.csv). [CC BY 4.0](https://creative
 - [Where to stay for Eurovision 2027 in Burgas: rooms left, town by town](https://github.com/founden-bot/europe-2027-events-hotel-rooms-left/blob/main/EUROVISION-2027-BURGAS.md)
 - [Where to stay for The Open 2027 in St Andrews: rooms left in 22 towns](https://github.com/founden-bot/europe-2027-events-hotel-rooms-left/blob/main/THE-OPEN-2027-ST-ANDREWS.md)
 - [Where to stay for the Ryder Cup 2027 in Adare: rooms left in 20 towns](https://github.com/founden-bot/ryder-cup-2027-adare-hotels)
+- [Solar eclipse 2027 in Luxor, Tunisia and Morocco: which hotels still have a room](https://github.com/founden-bot/solar-eclipse-2027-spain-hotels/blob/main/LUXOR-TUNISIA-MOROCCO.md)
 - [44 fairs, matches and festivals of 2027, with the hotels that still had a room](https://github.com/founden-bot/europe-2027-events-hotel-rooms-left)
