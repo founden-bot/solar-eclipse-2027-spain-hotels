@@ -37,6 +37,25 @@ Die Hotels mit Namen und einem Link zu diesen Nächten: **https://boutiqo.co/de/
 | Jerez de la Frontera | 1 Min. 22 s | 10:46:27 | 8 | 32 |
 | Ronda | 1 Min. 19 s | 10:47:34 | 5 | 18 |
 
+## Außerhalb Spaniens: Ägypten, Tunesien und Marokko
+
+Derselbe Schatten zieht weiter über Marokko, Tunesien und Ägypten. Am 27. Dezember 2026 haben wir dort in 12 Orten nach denselben Nächten gesucht: 33 Hotels hatten ein Zimmer, die meisten in Luxor (19) und Al Hoceima (5). Riads, Pensionen und Ferienwohnungen sind nicht mitgezählt.
+
+| Ort | Dunkel, etwa | Hotels mit freiem Zimmer |
+|---|---:|---:|
+| Luxor, Ägypten | 6 Min. 20 s | 19 |
+| Sohag, Ägypten | 6 Min. 20 s | 1 |
+| Assiut, Ägypten | 6 Min. 05 s | 2 |
+| Sfax, Tunesien | 5 Min. 40 s | keine |
+| Tanger, Marokko | 4 Min. 50 s | 2 |
+| Tetuan, Marokko | 4 Min. 50 s | keine |
+| Asilah, Marokko | 4 Min. 45 s | keine |
+| Houmt Souk, Tunesien | 4 Min. 40 s | 1 |
+| Midoun, Tunesien | 4 Min. 30 s | 2 |
+| Al Hoceima, Marokko | 4 Min. 25 s | 5 |
+| Chefchaouen, Marokko | 4 Min. 15 s | 1 |
+| Gabès, Tunesien | 4 Min. 05 s | keine |
+
 ## Vor der Buchung
 
 **Ich habe schon ein Zimmer in Málaga. Kann ich länger im Dunkeln stehen?** Ja. Die Vorortbahn C-1 fährt an der Küste entlang nach Torremolinos, Benalmádena und Fuengirola. Dort bleibt es bis zu 3 Min. 10 s dunkel. Fahren Sie früh los, Sie werden nicht allein sein.
