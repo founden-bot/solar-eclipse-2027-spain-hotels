@@ -37,6 +37,25 @@ Los hoteles por su nombre, con un enlace a esas noches (página en inglés): **h
 | Jerez de la Frontera | 1 min 22 s | 10:46:27 | 8 | 32 |
 | Ronda | 1 min 19 s | 10:47:34 | 5 | 18 |
 
+## Fuera de España: Egipto, Túnez y Marruecos
+
+La misma sombra sigue por Marruecos, Túnez y Egipto. El 27 de diciembre de 2026 buscamos allí las mismas noches en 12 localidades: 33 hoteles tenían habitación, la mayoría en Lúxor (19) y Alhucemas (5). No contamos riads, casas de huéspedes ni apartamentos.
+
+| Localidad | Oscuridad total, aprox. | Hoteles con habitación |
+|---|---:|---:|
+| Lúxor, Egipto | 6 min 20 s | 19 |
+| Sohag, Egipto | 6 min 20 s | 1 |
+| Asiut, Egipto | 6 min 05 s | 2 |
+| Sfax, Túnez | 5 min 40 s | ninguno |
+| Tánger, Marruecos | 4 min 50 s | 2 |
+| Tetuán, Marruecos | 4 min 50 s | ninguno |
+| Arcila, Marruecos | 4 min 45 s | ninguno |
+| Houmt Souk, Túnez | 4 min 40 s | 1 |
+| Midoun, Túnez | 4 min 30 s | 2 |
+| Alhucemas, Marruecos | 4 min 25 s | 5 |
+| Chauen, Marruecos | 4 min 15 s | 1 |
+| Gabès, Túnez | 4 min 05 s | ninguno |
+
 ## Antes de reservar
 
 **Ya tengo habitación en Málaga. ¿Puedo verlo durante más tiempo?** Sí. El tren de cercanías C-1 va por la costa hasta Torremolinos, Benalmádena y Fuengirola, donde la oscuridad dura hasta 3 min 10 s. Salga temprano, porque mucha gente hará lo mismo.
