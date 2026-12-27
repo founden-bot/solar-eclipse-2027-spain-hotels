@@ -60,4 +60,5 @@ The same table as a file: [`towns.csv`](towns.csv). [CC BY 4.0](https://creative
 ## Other big dates of 2027
 
 - [Six Nations 2027: which match weekends still have hotels](https://github.com/founden-bot/six-nations-2027-hotels)
+- [Where to stay for the Ryder Cup 2027 in Adare: rooms left in 20 towns](https://github.com/founden-bot/ryder-cup-2027-adare-hotels)
 - [44 fairs, matches and festivals of 2027, with the hotels that still had a room](https://github.com/founden-bot/europe-2027-events-hotel-rooms-left)
