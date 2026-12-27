@@ -37,6 +37,25 @@ De hotels met naam en een link naar deze nachten: **https://boutiqo.co/nl/evenem
 | Jerez de la Frontera | 1 min 22 s | 10:46:27 | 8 | 32 |
 | Ronda | 1 min 19 s | 10:47:34 | 5 | 18 |
 
+## Buiten Spanje: Egypte, Tunesië en Marokko
+
+Dezelfde schaduw trekt verder over Marokko, Tunesië en Egypte. Op 27 december 2026 zochten we daar in 12 plaatsen naar dezelfde nachten: 33 hotels hadden een kamer, de meeste in Luxor (19) en Al Hoceima (5). Riads, pensions en appartementen zijn niet meegeteld.
+
+| Plaats | Donker, ongeveer | Hotels met een kamer |
+|---|---:|---:|
+| Luxor, Egypte | 6 min 20 s | 19 |
+| Sohag, Egypte | 6 min 20 s | 1 |
+| Asyut, Egypte | 6 min 05 s | 2 |
+| Sfax, Tunesië | 5 min 40 s | geen |
+| Tanger, Marokko | 4 min 50 s | 2 |
+| Tétouan, Marokko | 4 min 50 s | geen |
+| Asilah, Marokko | 4 min 45 s | geen |
+| Houmt Souk, Tunesië | 4 min 40 s | 1 |
+| Midoun, Tunesië | 4 min 30 s | 2 |
+| Al Hoceima, Marokko | 4 min 25 s | 5 |
+| Chefchaouen, Marokko | 4 min 15 s | 1 |
+| Gabès, Tunesië | 4 min 05 s | geen |
+
 ## Voordat u boekt
 
 **Ik heb al een kamer in Málaga. Kan ik langer in het donker staan?** Ja. De voorstadstrein C-1 rijdt langs de kust naar Torremolinos, Benalmádena en Fuengirola, waar het tot 3 min 10 s donker blijft. Vertrek vroeg, u bent niet de enige.
