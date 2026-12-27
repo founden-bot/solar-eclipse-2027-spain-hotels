@@ -37,6 +37,25 @@ Les hôtels par leur nom, avec un lien vers ces nuits : **https://boutiqo.co/fr/
 | Jerez de la Frontera | 1 min 22 s | 10:46:27 | 8 | 32 |
 | Ronda | 1 min 19 s | 10:47:34 | 5 | 18 |
 
+## Hors d'Espagne : l'Égypte, la Tunisie et le Maroc
+
+La même ombre continue sur le Maroc, la Tunisie et l'Égypte. Le 27 décembre 2026, nous y avons cherché les mêmes nuits dans 12 villes : 33 hôtels avaient une chambre, surtout à Louxor (19) et Al Hoceima (5). Les riads, maisons d'hôtes et appartements ne sont pas comptés.
+
+| Ville | Obscurité totale, environ | Hôtels avec une chambre |
+|---|---:|---:|
+| Louxor, Égypte | 6 min 20 s | 19 |
+| Sohag, Égypte | 6 min 20 s | 1 |
+| Assiout, Égypte | 6 min 05 s | 2 |
+| Sfax, Tunisie | 5 min 40 s | aucun |
+| Tanger, Maroc | 4 min 50 s | 2 |
+| Tétouan, Maroc | 4 min 50 s | aucun |
+| Asilah, Maroc | 4 min 45 s | aucun |
+| Houmt Souk, Tunisie | 4 min 40 s | 1 |
+| Midoun, Tunisie | 4 min 30 s | 2 |
+| Al Hoceima, Maroc | 4 min 25 s | 5 |
+| Chefchaouen, Maroc | 4 min 15 s | 1 |
+| Gabès, Tunisie | 4 min 05 s | aucun |
+
 ## Avant de réserver
 
 **J'ai déjà une chambre à Malaga. Puis-je rester plus longtemps dans le noir ?** Oui. Le train de banlieue C-1 longe la côte jusqu'à Torremolinos, Benalmádena et Fuengirola, où l'obscurité dure jusqu'à 3 min 10 s. Partez tôt, vous ne serez pas seul.
