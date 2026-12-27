@@ -41,6 +41,27 @@ This page: English | [Deutsch](README.de.md) | [Español](README.es.md) | [Fran�
 | Jerez de la Frontera | 1 min 22 s | 10:46:27 | 8 | 32 |
 | Ronda | 1 min 19 s | 10:47:34 | 5 | 18 |
 
+## Outside Spain: Egypt, Tunisia and Morocco
+
+The same shadow goes on over Morocco, Tunisia and Egypt. On 27 December 2026 we looked in 12 places there for the same nights: 33 hotels had a room, most of them in Luxor (19) and Al Hoceima (5). Riads, guest houses and apartments are not counted.
+
+| Place | Totality, about | Hotels with a room |
+|---|---:|---:|
+| Luxor, Egypt | 6 min 20 s | 19 |
+| Sohag, Egypt | 6 min 20 s | 1 |
+| Asyut, Egypt | 6 min 05 s | 2 |
+| Sfax, Tunisia | 5 min 40 s | none |
+| Tangier, Morocco | 4 min 50 s | 2 |
+| Tétouan, Morocco | 4 min 50 s | none |
+| Asilah, Morocco | 4 min 45 s | none |
+| Houmt Souk, Tunisia | 4 min 40 s | 1 |
+| Midoun, Tunisia | 4 min 30 s | 2 |
+| Al Hoceima, Morocco | 4 min 25 s | 5 |
+| Chefchaouen, Morocco | 4 min 15 s | 1 |
+| Gabès, Tunisia | 4 min 05 s | none |
+
+[Luxor, Tunisia and Morocco in full, with the names of the hotels](LUXOR-TUNISIA-MOROCCO.md)
+
 ## Before you book
 
 **I already have a room in Málaga. Can I see more of it?** Yes. The C-1 suburban train runs along the coast to Torremolinos, Benalmádena and Fuengirola, where it stays dark for up to 3 min 10 s. Leave early: you will not be the only one.
