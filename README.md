@@ -6,7 +6,9 @@ Monday 2 August 2027, dark from about 10:45 to 10:52 in the morning, local time.
 
 The hotels that had a room, by name, with links to their dates: **https://boutiqo.co/events/solar-eclipse-2027-spain**
 
-[Deutsch](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien) | [Français](https://boutiqo.co/fr/evenements/eclipse-solaire-2027-espagne) | [Nederlands](https://boutiqo.co/nl/evenementen/zonsverduistering-2027-spanje)
+The same list in: [Deutsch](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien) | [Français](https://boutiqo.co/fr/evenements/eclipse-solaire-2027-espagne) | [Nederlands](https://boutiqo.co/nl/evenementen/zonsverduistering-2027-spanje)
+
+This page: English | [Deutsch](README.de.md) | [Español](README.es.md) | [Français](README.fr.md) | [Nederlands](README.nl.md)
 
 ![Solar eclipse 2027 in Spain: towns with hotels left](https://raw.githubusercontent.com/founden-bot/small-hotels-europe-open-data/main/images/solar-eclipse-2027-spain-hotels-left.png)
 
