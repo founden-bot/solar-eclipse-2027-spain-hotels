@@ -1,27 +1,29 @@
-# Solar eclipse of 2 August 2027 in Spain: totality and hotel rooms, town by town
+# Solar eclipse of 2 August 2027 in Spain: totality and hotel rooms left, town by town
 
-26 towns in southern Spain under the path of the total solar eclipse of Monday 2 August 2027: when totality starts in each, how many hotels still had a room for two for the nights of 1 to 3 August, and how many apartments and holiday homes were open alongside them.
+Monday 2 August 2027, dark from about 10:45 to 10:52 in the morning, local time.
 
-**Updated 2026-12-26: 73 hotels across 26 towns had a room. 9 towns had no hotels left.**
+**On 26 December 2026 we looked in 26 towns for the nights of 1 to 3 August: 73 hotels still had a room (72 on 23 December), in 17 of them. The other 9 towns had no hotel left.** More than 3 minutes of darkness and a hotel with a room: Tarifa (1), Barbate (1), Vejer de la Frontera (1), Conil de la Frontera (1), Estepona (3), Chiclana de la Frontera (2), Marbella (1), Fuengirola (2). Apartments, holiday homes and guest houses with a room: 921.
 
-Live page with bookable stays on Screen 1: **[Boutiqo: Solar Eclipse 2027 in Spain (EN)](https://boutiqo.co/events/solar-eclipse-2027-spain)** | [Deutsch](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien) | [Francais](https://boutiqo.co/fr/evenements/eclipse-solaire-2027-espagne) | [Nederlands](https://boutiqo.co/nl/evenementen/zonsverduistering-2027-spanje)
+The hotels that had a room, by name, with links to their dates: **https://boutiqo.co/events/solar-eclipse-2027-spain**
 
-![Solar Eclipse 2027 in Spain: towns with hotels still open](https://raw.githubusercontent.com/founden-bot/small-hotels-europe-open-data/main/images/solar-eclipse-2027-spain-hotels-left.png)
+[Deutsch](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien) | [Français](https://boutiqo.co/fr/evenements/eclipse-solaire-2027-espagne) | [Nederlands](https://boutiqo.co/nl/evenementen/zonsverduistering-2027-spanje)
 
-| Town | Totality | Starts | Hotels with a room | Apartments / homes |
-|---|---|---|---|---|
+![Solar eclipse 2027 in Spain: towns with hotels left](https://raw.githubusercontent.com/founden-bot/small-hotels-europe-open-data/main/images/solar-eclipse-2027-spain-hotels-left.png)
+
+| Town | Totality | Starts | Hotels with a room | Apartments, homes, guest houses |
+|---|---:|---:|---:|---:|
 | Ceuta | 4 min 49 s | 10:45:23 | none | 1 |
 | Tarifa | 4 min 38 s | 10:45:11 | 1 | 12 |
+| Melilla | 4 min 34 s | 10:48:15 | none | none |
 | Algeciras | 4 min 27 s | 10:45:29 | none | 16 |
 | La Línea de la Concepción | 4 min 23 s | 10:45:39 | none | 3 |
-| Los Barrios | 4 min 19 s | 10:45:31 | none | 0 |
+| Los Barrios | 4 min 19 s | 10:45:31 | none | none |
 | San Roque | 4 min 17 s | 10:45:40 | none | 1 |
 | Barbate | 4 min 16 s | 10:45:03 | 1 | 14 |
 | Vejer de la Frontera | 4 min 05 s | 10:45:06 | 1 | 25 |
 | Conil de la Frontera | 4 min 01 s | 10:45:01 | 1 | 39 |
-| Melilla | 4 min 34 s | 10:48:15 | none | 0 |
 | Estepona | 3 min 37 s | 10:46:21 | 3 | 31 |
-| Casares | 3 min 31 s | 10:46:15 | none | 0 |
+| Casares | 3 min 31 s | 10:46:15 | none | none |
 | Chiclana de la Frontera | 3 min 29 s | 10:45:16 | 2 | 33 |
 | Marbella | 3 min 17 s | 10:46:51 | 1 | 39 |
 | San Fernando | 3 min 15 s | 10:45:20 | none | 3 |
@@ -37,12 +39,22 @@ Live page with bookable stays on Screen 1: **[Boutiqo: Solar Eclipse 2027 in Spa
 | Jerez de la Frontera | 1 min 22 s | 10:46:27 | 8 | 32 |
 | Ronda | 1 min 19 s | 10:47:34 | 5 | 18 |
 
-## Other 2027 European Major Events: Verified Room Counts (Dec 25-26, 2026)
+## Before you book
 
-- **Six Nations 2027 (all 15 match weekends):** Cardiff down to 23 hotels for Wales v England (Mar 5-7) and 27 for Wales v Ireland (Feb 19-21), vs 46 quiet; Dublin down to 96 for Ireland v France on St Patrick's Festival weekend (Mar 12-14). [Full 15-match table & open stays](https://boutiqo.co/blog/six-nations-2027-hotels-every-match-weekend)
-- **Ryder Cup 2027 at Adare Manor (Sept 16-20):** Only 5 hotels left across 20 Irish towns (+ 94 homes and apartments). [20-town rail & room guide](https://boutiqo.co/blog/ryder-cup-2027-adare-where-to-stay)
-- **The Open 2027 at St Andrews (July 14-19):** 1 hotel left in Fife (10 km south of St Andrews), 2 in Dundee, 1 in Perth across 22 towns. [22-town room guide](https://boutiqo.co/blog/the-open-2027-st-andrews-where-to-stay)
-- **Eurovision 2027 in Burgas (May 2027):** [Burgas & Black Sea coast room guide](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay)
-- **European Hotel Weekend Extra-Cost Map (25 cities + 42-city CSV):** [Interactive map](https://boutiqo.co/hotel-weekend-costs) | [CSV](https://boutiqo.co/hotel-weekend-costs/data.csv)
+**I already have a room in Málaga. Can I see more of it?** Yes. The C-1 suburban train runs along the coast to Torremolinos, Benalmádena and Fuengirola, where it stays dark for up to 3 min 10 s. Leave early: you will not be the only one.
 
-*Compiled by [Boutiqo](https://boutiqo.co). Counts reflect Booking.com availability for two guests on the checked date; some independent hotels sell rooms directly outside Booking.com.*
+**Can I stay in Seville or Granada?** You can sleep there, but it will not go dark: the Moon covers 98% of the Sun's width in Seville and 99% in Granada. You would have to travel into the path that morning. Jerez and Ronda are inside it.
+
+**Why does a hotel show no room?** Not always because it is full. In August 2026 the hoteliers' association of Cádiz said some hotels had blocked the eclipse nights and not put them on sale yet. Some luxury hotels sell only five nights: try 1 to 6 August, or write to the hotel.
+
+## How we counted
+
+On 26 December 2026 we opened Booking.com's results for each town, for two adults in one room on the nights above, and wrote down how many hotels had a room. Only hotels at most 10 km from the centre count for a town. The apartments, homes and guest houses are its count of everything else, read on 25 December 2026. Nothing here is estimated. The numbers change every day, and some hotels sell rooms only on their own site or have not opened these dates yet, so a low number does not always mean full.
+
+Times per town: Instituto Geográfico Nacional. Gibraltar, which the Spanish table leaves out, had no hotel with a room either.
+
+The same table as a file: [`towns.csv`](towns.csv). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use it for anything and name Boutiqo (https://boutiqo.co) as the source.
+
+## Other big dates of 2027
+
+- [44 fairs, matches and festivals of 2027, with the hotels that still had a room](https://github.com/founden-bot/europe-2027-events-hotel-rooms-left)
