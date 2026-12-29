@@ -8,6 +8,8 @@ Zusammengestellt von Boutiqo (https://boutiqo.co), einer Vergleichsseite für kl
 
 Die Hotels mit Namen und einem Link zu diesen Nächten: **https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien**
 
+**Zimmer und Preise von heute**, Ort für Ort, Hotels und Ferienwohnungen, auf einer Karte: **https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien#prices**
+
 [English](README.md) | Deutsch | [Español](README.es.md) | [Français](README.fr.md) | [Nederlands](README.nl.md)
 
 | Ort | Dunkel | Beginn | Hotels mit freiem Zimmer | Ferienwohnungen, Ferienhäuser, Pensionen |
