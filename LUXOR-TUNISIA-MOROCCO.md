@@ -2,6 +2,8 @@
 
 **On 27 December 2026, 19 hotels in Luxor had a room for two for the nights of 1 to 3 August. It stays dark there for about 6 min 20 s, close to the longest of the whole path, just after one in the afternoon.** In 12 places in Egypt, Tunisia and Morocco together it was 33 hotels, most of them in Luxor (19) and Al Hoceima (5).
 
+Made by Boutiqo (https://boutiqo.co), a comparison site for small hotels in Europe, from its own checks. How we checked is at the end.
+
 Every place with a link to these nights: **https://boutiqo.co/events/solar-eclipse-2027-spain#other-countries**
 
 | Place | Country | Totality, about | Hotels with a room |
