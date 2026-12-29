@@ -8,6 +8,8 @@ Gemaakt door Boutiqo (https://boutiqo.co), een vergelijkingssite voor kleine hot
 
 De hotels met naam en een link naar deze nachten: **https://boutiqo.co/nl/evenementen/zonsverduistering-2027-spanje**
 
+**Kamers en prijzen van vandaag**, plaats voor plaats, hotels en vakantiehuizen, op een kaart: **https://boutiqo.co/nl/evenementen/zonsverduistering-2027-spanje#prices**
+
 [English](README.md) | [Deutsch](README.de.md) | [Español](README.es.md) | [Français](README.fr.md) | Nederlands
 
 | Plaats | Donker | Begint | Hotels met een kamer | Appartementen, vakantiehuizen, pensions |
