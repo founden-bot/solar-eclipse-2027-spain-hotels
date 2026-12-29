@@ -8,6 +8,8 @@ Made by Boutiqo (https://boutiqo.co), a comparison site for small hotels in Euro
 
 The hotels that had a room, by name, with links to their dates: **https://boutiqo.co/events/solar-eclipse-2027-spain**
 
+**Prices** are not written here, because they change by the hour. Today's rooms and prices, town by town, hotels and holiday homes: **https://boutiqo.co/events/solar-eclipse-2027-spain#prices**
+
 The same list in: [Deutsch](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien) | [Français](https://boutiqo.co/fr/evenements/eclipse-solaire-2027-espagne) | [Nederlands](https://boutiqo.co/nl/evenementen/zonsverduistering-2027-spanje)
 
 This page: English | [Deutsch](README.de.md) | [Español](README.es.md) | [Français](README.fr.md) | [Nederlands](README.nl.md)
@@ -66,25 +68,25 @@ The same shadow goes on over Morocco, Tunisia and Egypt. On 27 December 2026 we 
 
 ## Hotels that had a room, by name
 
-Up to eight in each place, the ones guests rate best first, with free cancellation where we saw it offered. The link opens them on these nights.
+Up to eight in each place, the ones guests rate best first, with free cancellation where we saw it offered. The first link opens them on these nights, the second a map of what can be booked there today, with prices.
 
-- **[Málaga](https://boutiqo.co/events/solar-eclipse-2027-spain#malaga):** Coeo Santa María Cathedral Signature Apartments (free cancellation); Naranjas y Limones Málaga; Catalonia Puerta del Mar; Only YOU Hotel Málaga; Soho Boutique Castillo de Santa Catalina; Coeo Despertar Rooftop Terrace Exclusive Apartments (free cancellation); Coeo Frailes Design Apartments; Huelin Edificio Apartamentos (free cancellation)
-- **[Jerez de la Frontera](https://boutiqo.co/events/solar-eclipse-2027-spain#jerez):** Eurostars Asta Regia Jerez; esZentrico Suites & Rooftop Bar (free cancellation); Barceló Jerez Montecastillo & Convention Center; B&B Hotel Jerez; Exe Guadalete; Itaca Jerez by Soho Boutique; Barceló Montecastillo Golf; Soho Boutique Jerez
-- **[Cádiz](https://boutiqo.co/events/solar-eclipse-2027-spain#cadiz):** Hotel Monte Puertatierra; Hotel Boutique Convento Cádiz; Soho Boutique Columela; Hotel Spa Cádiz Plaza; Palacete de La Alameda; Torre Camelia by Luxury Suites Cádiz
-- **[El Puerto de Santa María](https://boutiqo.co/events/solar-eclipse-2027-spain#el-puerto):** Soho Boutique Duques de Medinaceli; Soho Boutique Vistahermosa; Petit Palace Santa María; Crisol Monasterio de San Miguel; Hotel Spa del Mar; Hotel Puerto Sherry
-- **[Ronda](https://boutiqo.co/events/solar-eclipse-2027-spain#ronda):** Hotel Boutique Molino del Arco; Catalonia Ronda; Catalonia Reina Victoria; Soho Boutique Palacio San Gabriel; Amaranta Hotel Boutique
-- **[Estepona](https://boutiqo.co/events/solar-eclipse-2027-spain#estepona):** Hotel Boutique Casa Veracruz (free cancellation); Exe Estepona Thalasso & Spa; Royal Suites Estepona by Croma (free cancellation)
-- **[Chiclana de la Frontera](https://boutiqo.co/events/solar-eclipse-2027-spain#chiclana):** Crisol Chiclana; Hotel Balneario de Chiclana (free cancellation)
-- **[Fuengirola](https://boutiqo.co/events/solar-eclipse-2027-spain#fuengirola):** Hotel Angela; Ilunion Fuengirola (free cancellation)
-- **[Benalmádena](https://boutiqo.co/events/solar-eclipse-2027-spain#benalmadena):** ArtPlatinum Suites & Apartments; Vive Costa Azul
-- **[Mijas](https://boutiqo.co/events/solar-eclipse-2027-spain#mijas):** TRH Mijas; Ilunion Hacienda de Mijas (free cancellation)
-- **[Torremolinos](https://boutiqo.co/events/solar-eclipse-2027-spain#torremolinos):** Costa del Sol Torremolinos Hotel; Hotel Zen Airport
-- **[Tarifa](https://boutiqo.co/events/solar-eclipse-2027-spain#tarifa):** Cortijo Las Piñas
-- **[Barbate](https://boutiqo.co/events/solar-eclipse-2027-spain#barbate):** Hotel Boutique Zahara, Zahara de los Atunes
-- **[Vejer de la Frontera](https://boutiqo.co/events/solar-eclipse-2027-spain#vejer):** Hotel Boutique V
-- **[Conil de la Frontera](https://boutiqo.co/events/solar-eclipse-2027-spain#conil):** Hotel Antantie (free cancellation)
-- **[Marbella](https://boutiqo.co/events/solar-eclipse-2027-spain#marbella):** Cortijo Boutique Marbella
-- **[Nerja](https://boutiqo.co/events/solar-eclipse-2027-spain#nerja):** Apartamentos Latin (free cancellation)
+- **[Málaga](https://boutiqo.co/events/solar-eclipse-2027-spain#malaga):** Coeo Santa María Cathedral Signature Apartments (free cancellation); Naranjas y Limones Málaga; Catalonia Puerta del Mar; Only YOU Hotel Málaga; Soho Boutique Castillo de Santa Catalina; Coeo Despertar Rooftop Terrace Exclusive Apartments (free cancellation); Coeo Frailes Design Apartments; Huelin Edificio Apartamentos (free cancellation). [Today's rooms and prices in Málaga](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-malaga)
+- **[Jerez de la Frontera](https://boutiqo.co/events/solar-eclipse-2027-spain#jerez):** Eurostars Asta Regia Jerez; esZentrico Suites & Rooftop Bar (free cancellation); Barceló Jerez Montecastillo & Convention Center; B&B Hotel Jerez; Exe Guadalete; Itaca Jerez by Soho Boutique; Barceló Montecastillo Golf; Soho Boutique Jerez. [Today's rooms and prices in Jerez de la Frontera](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-jerez)
+- **[Cádiz](https://boutiqo.co/events/solar-eclipse-2027-spain#cadiz):** Hotel Monte Puertatierra; Hotel Boutique Convento Cádiz; Soho Boutique Columela; Hotel Spa Cádiz Plaza; Palacete de La Alameda; Torre Camelia by Luxury Suites Cádiz. [Today's rooms and prices in Cádiz](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-cadiz)
+- **[El Puerto de Santa María](https://boutiqo.co/events/solar-eclipse-2027-spain#el-puerto):** Soho Boutique Duques de Medinaceli; Soho Boutique Vistahermosa; Petit Palace Santa María; Crisol Monasterio de San Miguel; Hotel Spa del Mar; Hotel Puerto Sherry. [Today's rooms and prices in El Puerto de Santa María](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-el-puerto)
+- **[Ronda](https://boutiqo.co/events/solar-eclipse-2027-spain#ronda):** Hotel Boutique Molino del Arco; Catalonia Ronda; Catalonia Reina Victoria; Soho Boutique Palacio San Gabriel; Amaranta Hotel Boutique. [Today's rooms and prices in Ronda](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-ronda)
+- **[Estepona](https://boutiqo.co/events/solar-eclipse-2027-spain#estepona):** Hotel Boutique Casa Veracruz (free cancellation); Exe Estepona Thalasso & Spa; Royal Suites Estepona by Croma (free cancellation). [Today's rooms and prices in Estepona](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-estepona)
+- **[Chiclana de la Frontera](https://boutiqo.co/events/solar-eclipse-2027-spain#chiclana):** Crisol Chiclana; Hotel Balneario de Chiclana (free cancellation). [Today's rooms and prices in Chiclana de la Frontera](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-chiclana)
+- **[Fuengirola](https://boutiqo.co/events/solar-eclipse-2027-spain#fuengirola):** Hotel Angela; Ilunion Fuengirola (free cancellation). [Today's rooms and prices in Fuengirola](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-fuengirola)
+- **[Benalmádena](https://boutiqo.co/events/solar-eclipse-2027-spain#benalmadena):** ArtPlatinum Suites & Apartments; Vive Costa Azul. [Today's rooms and prices in Benalmádena](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-benalmadena)
+- **[Mijas](https://boutiqo.co/events/solar-eclipse-2027-spain#mijas):** TRH Mijas; Ilunion Hacienda de Mijas (free cancellation). [Today's rooms and prices in Mijas](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-mijas)
+- **[Torremolinos](https://boutiqo.co/events/solar-eclipse-2027-spain#torremolinos):** Costa del Sol Torremolinos Hotel; Hotel Zen Airport. [Today's rooms and prices in Torremolinos](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-torremolinos)
+- **[Tarifa](https://boutiqo.co/events/solar-eclipse-2027-spain#tarifa):** Cortijo Las Piñas. [Today's rooms and prices in Tarifa](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-tarifa)
+- **[Barbate](https://boutiqo.co/events/solar-eclipse-2027-spain#barbate):** Hotel Boutique Zahara, Zahara de los Atunes. [Today's rooms and prices in Barbate](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-barbate)
+- **[Vejer de la Frontera](https://boutiqo.co/events/solar-eclipse-2027-spain#vejer):** Hotel Boutique V. [Today's rooms and prices in Vejer de la Frontera](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-vejer)
+- **[Conil de la Frontera](https://boutiqo.co/events/solar-eclipse-2027-spain#conil):** Hotel Antantie (free cancellation). [Today's rooms and prices in Conil de la Frontera](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-conil)
+- **[Marbella](https://boutiqo.co/events/solar-eclipse-2027-spain#marbella):** Cortijo Boutique Marbella. [Today's rooms and prices in Marbella](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-marbella)
+- **[Nerja](https://boutiqo.co/events/solar-eclipse-2027-spain#nerja):** Apartamentos Latin (free cancellation). [Today's rooms and prices in Nerja](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-nerja)
 
 ## Before you book
 
