@@ -4,6 +4,8 @@ Lundi 2 août 2027, dans le noir de 10 h 45 à 10 h 52 environ, heure locale.
 
 **Le 26 décembre 2026, nous avons cherché une chambre dans 26 villes pour les nuits du 1er au 3 août : 73 hôtels en avaient encore une, répartis dans 17 villes. Dans les 9 autres, plus aucun hôtel n'était libre.** Plus de 3 minutes dans le noir et un hôtel encore libre : Tarifa (1), Barbate (1), Vejer de la Frontera (1), Conil de la Frontera (1), Estepona (3), Chiclana de la Frontera (2), Marbella (1), Fuengirola (2). Appartements, maisons et chambres d'hôtes libres : 921.
 
+Liste établie par Boutiqo (https://boutiqo.co), un comparateur de petits hôtels en Europe, à partir de ses propres vérifications. Notre méthode est expliquée à la fin.
+
 Les hôtels par leur nom, avec un lien vers ces nuits : **https://boutiqo.co/fr/evenements/eclipse-solaire-2027-espagne**
 
 [English](README.md) | [Deutsch](README.de.md) | [Español](README.es.md) | Français | [Nederlands](README.nl.md)
