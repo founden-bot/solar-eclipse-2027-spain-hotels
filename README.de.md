@@ -4,6 +4,8 @@ Montag, 2. August 2027, dunkel von etwa 10:45 bis 10:52 Uhr morgens Ortszeit.
 
 **Am 26. Dezember 2026 haben wir in 26 Orten nach Zimmern vom 1. bis 3. August gesucht: 73 Hotels hatten noch eines, verteilt auf 17 Orte. In den anderen 9 Orten war kein Hotel mehr frei.** Mehr als 3 Minuten dunkel und noch ein Hotel frei: Tarifa (1), Barbate (1), Vejer de la Frontera (1), Conil de la Frontera (1), Estepona (3), Chiclana de la Frontera (2), Marbella (1), Fuengirola (2). Freie Ferienwohnungen, Ferienhäuser und Pensionen: 921.
 
+Zusammengestellt von Boutiqo (https://boutiqo.co), einer Vergleichsseite für kleine Hotels in Europa, aus eigenen Prüfungen. Wie wir nachgesehen haben, steht am Ende.
+
 Die Hotels mit Namen und einem Link zu diesen Nächten: **https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien**
 
 [English](README.md) | Deutsch | [Español](README.es.md) | [Français](README.fr.md) | [Nederlands](README.nl.md)
