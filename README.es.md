@@ -4,6 +4,8 @@ Lunes 2 de agosto de 2027, a oscuras entre las 10:45 y las 10:52 de la mañana a
 
 **El 26 de diciembre de 2026 buscamos habitación en 26 localidades para las noches del 1 al 3 de agosto: 73 hoteles aún tenían una, repartidos en 17 localidades. En las otras 9 no quedaba ningún hotel.** Más de 3 minutos a oscuras y algún hotel libre: Tarifa (1), Barbate (1), Vejer de la Frontera (1), Conil de la Frontera (1), Estepona (3), Chiclana de la Frontera (2), Marbella (1), Fuengirola (2). Apartamentos, casas y hostales libres: 921.
 
+Lista elaborada por Boutiqo (https://boutiqo.co), un comparador de hoteles pequeños en Europa, a partir de sus propias comprobaciones. Al final explicamos cómo lo miramos.
+
 Los hoteles por su nombre, con un enlace a esas noches (página en inglés): **https://boutiqo.co/events/solar-eclipse-2027-spain**
 
 [English](README.md) | [Deutsch](README.de.md) | Español | [Français](README.fr.md) | [Nederlands](README.nl.md)
