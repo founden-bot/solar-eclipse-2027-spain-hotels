@@ -4,6 +4,8 @@ Monday 2 August 2027, dark from about 10:45 to 10:52 in the morning, local time.
 
 **On 26 December 2026 we looked in 26 towns for the nights of 1 to 3 August: 73 hotels still had a room (72 on 23 December), in 17 of them. The other 9 towns had no hotel left.** More than 3 minutes of darkness and a hotel with a room: Tarifa (1), Barbate (1), Vejer de la Frontera (1), Conil de la Frontera (1), Estepona (3), Chiclana de la Frontera (2), Marbella (1), Fuengirola (2). Apartments, holiday homes and guest houses with a room: 921.
 
+Made by Boutiqo (https://boutiqo.co), a comparison site for small hotels in Europe, from its own checks. How we checked is at the end.
+
 The hotels that had a room, by name, with links to their dates: **https://boutiqo.co/events/solar-eclipse-2027-spain**
 
 The same list in: [Deutsch](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien) | [Français](https://boutiqo.co/fr/evenements/eclipse-solaire-2027-espagne) | [Nederlands](https://boutiqo.co/nl/evenementen/zonsverduistering-2027-spanje)
