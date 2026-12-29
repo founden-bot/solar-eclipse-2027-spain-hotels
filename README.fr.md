@@ -8,6 +8,8 @@ Liste établie par Boutiqo (https://boutiqo.co), un comparateur de petits hôtel
 
 Les hôtels par leur nom, avec un lien vers ces nuits : **https://boutiqo.co/fr/evenements/eclipse-solaire-2027-espagne**
 
+**Chambres et prix du jour**, ville par ville, hôtels et locations, sur une carte : **https://boutiqo.co/fr/evenements/eclipse-solaire-2027-espagne#prices**
+
 [English](README.md) | [Deutsch](README.de.md) | [Español](README.es.md) | Français | [Nederlands](README.nl.md)
 
 | Ville | Obscurité totale | Début | Hôtels avec une chambre | Appartements, maisons, chambres d'hôtes |
