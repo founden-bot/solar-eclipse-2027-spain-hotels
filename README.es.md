@@ -8,6 +8,8 @@ Lista elaborada por Boutiqo (https://boutiqo.co), un comparador de hoteles peque
 
 Los hoteles por su nombre, con un enlace a esas noches (página en inglés): **https://boutiqo.co/events/solar-eclipse-2027-spain**
 
+**Habitaciones y precios de hoy**, localidad por localidad, hoteles y casas, en un mapa (página en inglés): **https://boutiqo.co/events/solar-eclipse-2027-spain#prices**
+
 [English](README.md) | [Deutsch](README.de.md) | Español | [Français](README.fr.md) | [Nederlands](README.nl.md)
 
 | Localidad | Oscuridad total | Empieza | Hoteles con habitación | Apartamentos, casas y hostales |
