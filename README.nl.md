@@ -4,6 +4,8 @@ Maandag 2 augustus 2027, donker van ongeveer 10:45 tot 10:52 uur 's ochtends, pl
 
 **Op 26 december 2026 zochten we in 26 plaatsen een kamer voor de nachten van 1 tot 3 augustus: 73 hotels hadden er nog een, verdeeld over 17 plaatsen. In de andere 9 plaatsen was geen hotel meer vrij.** Langer dan 3 minuten donker en nog een hotel vrij: Tarifa (1), Barbate (1), Vejer de la Frontera (1), Conil de la Frontera (1), Estepona (3), Chiclana de la Frontera (2), Marbella (1), Fuengirola (2). Vrije appartementen, vakantiehuizen en pensions: 921.
 
+Gemaakt door Boutiqo (https://boutiqo.co), een vergelijkingssite voor kleine hotels in Europa, op basis van eigen controles. Hoe we hebben gekeken, staat onderaan.
+
 De hotels met naam en een link naar deze nachten: **https://boutiqo.co/nl/evenementen/zonsverduistering-2027-spanje**
 
 [English](README.md) | [Deutsch](README.de.md) | [Español](README.es.md) | [Français](README.fr.md) | Nederlands
