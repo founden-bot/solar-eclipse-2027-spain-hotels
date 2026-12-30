@@ -60,6 +60,32 @@ La misma sombra sigue por Marruecos, Túnez y Egipto. El 27 de diciembre de 2026
 | Chauen, Marruecos | 4 min 15 s | 1 |
 | Gabès, Túnez | 4 min 05 s | ninguno |
 
+## Lo que dicen los alojamientos en su propia web
+
+Abrimos las webs de 693 alojamientos dentro de la franja y encontramos 21 que hablan de estas noches. Esto decía cada uno el 30 de diciembre de 2026. Algunos venden el eclipse solo ellos mismos, así que un portal de reservas puede no mostrar nada aunque les quede una habitación.
+
+- **Boat Haus** (La Línea de la Concepción, 4 min 23 s): Casas flotantes en el puerto deportivo: quedan libres 10 de las 20 para la noche del 1 de agosto. Incluye desayuno, aparcamiento y gafas homologadas; se puede añadir media pensión.
+- **Hotel Salobreña** (Salobreña, unos 1 min 40 s): Un paquete para dos por 554 €: las noches del 1 y del 2 de agosto en habitación doble, una cena, un desayuno especial y gafas homologadas. Para una persona, 357 €.
+- **Casa Lunarito** (Vejer de la Frontera, 4 min 5 s): Admite reservas para el eclipse en su propia web, donde promete su mejor precio. Incluye un aperitivo en sus terrazas, y otra terraza se alquila para telescopios.
+- **Hotel Alborán** (Algeciras, 4 min 27 s): Admite reservas para el eclipse solo a través de su propia web.
+- **El Tambor del Llano** (Grazalema, unos 50 s): Dos noches en torno al 2 de agosto para un grupo reducido, con guía de astronomía, buena mesa y música al atardecer. El programa está en su web.
+- **Villa El Sueño Blanco** (Salobreña, unos 1 min 40 s): La villa entera para la semana del 31 de julio al 7 de agosto por 4.950 €.
+- **Al Wadi** (Luxor, unos 6 min 20 s): Cuatro noches del 30 de julio al 3 de agosto con pensión completa y visitas guiadas, desde 6.800 € para dos. Quedan 4 de sus 22 habitaciones. Se reserva por correo y no se devuelve el dinero.
+- **Villa Kamose** (Luxor, unos 6 min 20 s): Cuatro noches del 30 de julio al 3 de agosto con pensión completa, 10.000 dólares por suite para una o dos personas. Quedan dos suites. Las otras cuatro casas de la misma oferta están completas.
+- **Royal Nile Villas** (Luxor, unos 6 min 20 s): Mínimo cuatro noches, con todas las comidas y traslados al aeropuerto. Una cuarta parte se paga por adelantado y no se devuelve. El precio se da a petición.
+- **Luxor Best Tours & Flats** (Luxor, unos 6 min 20 s): Un piso en la orilla este para dos, de 1.500 dólares por una noche a 3.900 por cuatro, entre el 30 de julio y el 6 de agosto. Incluye traslados, una cena en el Nilo y una observación guiada. La mitad se paga por adelantado y no se devuelve.
+- **Qena University Guest House** (Qena, unos 6 min 10 s): El instituto de astronomía de Egipto ofrece aquí hasta tres noches, del 31 de julio al 3 de agosto, con todas las comidas y un sitio para observar en la universidad o en el templo de Dendera. Su lista de precios por persona indica 750 dólares la noche en habitación doble. Inscripción hasta el 30 de junio de 2027 o hasta completar plazas.
+- **Beit Al Madina** (Luxor, unos 6 min 20 s): Una estancia para el eclipse con observación desde su azotea, visitas guiadas a los templos y cocina egipcia.
+- **Rohanou Beach Resort** (El Quseir): Reserva diez habitaciones para el eclipse.
+- **Sunset Rental** (Sotogrande, unos 4 min 10 s): Apartamentos en Sotogrande y Manilva, ofrecidos del 31 de julio al 2 de agosto en su propia web.
+- **Inmatur** (Cádiz, 2 min 55 s): Dice que tiene sitio para el eclipse: un loft de dos dormitorios en Cádiz, a 500 m de la playa, y un piso de tres dormitorios en San Fernando.
+- **Villas Colores** (Salobreña, unos 1 min 40 s): Pide reservar pronto la semana del 2 de agosto.
+- **Casa Andaluza** (Conil de la Frontera, 4 min 1 s): Aconseja no dejar la reserva para las últimas semanas.
+- **Hostal Trafalgar** (Barbate, 4 min 16 s): Espera un agosto con muchos visitantes y recomienda consultar la disponibilidad con antelación.
+- **Villa Flamenca** (Nerja, 1 min 38 s): Recomienda organizar la estancia con antelación. El mismo dueño lleva Villa Frigiliana, monte arriba.
+- **Tarifa Cozy House** (Tarifa, 4 min 38 s): Aconseja dormir en Tarifa la noche anterior y reservar con antelación.
+- **Victory Suites** (Gibraltar, unos 4 min 30 s): Avisa de que Gibraltar tiene muy pocas habitaciones y de que en parte de la ladera oeste el propio Peñón tapa el Sol.
+
 ## Antes de reservar
 
 **Ya tengo habitación en Málaga. ¿Puedo verlo durante más tiempo?** Sí. El tren de cercanías C-1 va por la costa hasta Torremolinos, Benalmádena y Fuengirola, donde la oscuridad dura hasta 3 min 10 s. Salga temprano, porque mucha gente hará lo mismo.
