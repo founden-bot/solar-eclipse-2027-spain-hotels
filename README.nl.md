@@ -60,6 +60,32 @@ Dezelfde schaduw trekt verder over Marokko, Tunesië en Egypte. Op 27 december 2
 | Chefchaouen, Marokko | 4 min 15 s | 1 |
 | Gabès, Tunesië | 4 min 05 s | geen |
 
+## Wat overnachtingsadressen op hun eigen website zeggen
+
+We openden de websites van 693 overnachtingsadressen in de zone en vonden er 21 die over deze nachten schrijven. Dit stond er op 30 december 2026. Sommige verkopen de eclips alleen zelf. Een boekingssite toont dan niets, terwijl er nog een kamer is.
+
+- **Boat Haus** (La Línea de la Concepción, 4 min 23 s): Drijvende huizen in de jachthaven: 10 van de 20 zijn nog vrij voor de nacht van 1 augustus. Ontbijt, parkeren en gekeurde brillen zijn inbegrepen, halfpension kan erbij.
+- **Hotel Salobreña** (Salobreña, ongeveer 1 min 40 s): Een pakket voor twee van € 554: de nachten van 1 en 2 augustus in een tweepersoonskamer, een diner, een speciaal ontbijt en gekeurde brillen. Voor één persoon € 357.
+- **Casa Lunarito** (Vejer de la Frontera, 4 min 5 s): Neemt boekingen voor de eclips aan op de eigen website en belooft daar de beste prijs. Een drankje op de terrassen hoort erbij, en een ander terras is te huur voor telescopen.
+- **Hotel Alborán** (Algeciras, 4 min 27 s): Neemt boekingen voor de eclips alleen aan via de eigen website.
+- **El Tambor del Llano** (Grazalema, ongeveer 50 s): Twee nachten rond 2 augustus voor een kleine groep, met een sterrengids, goed eten en muziek bij zonsondergang. Het programma staat op de website.
+- **Villa El Sueño Blanco** (Salobreña, ongeveer 1 min 40 s): De hele villa voor de week van 31 juli tot 7 augustus voor € 4.950.
+- **Al Wadi** (Luxor, ongeveer 6 min 20 s): Vier nachten van 30 juli tot 3 augustus met volpension en rondleidingen, vanaf € 6.800 voor twee. Van de 22 kamers zijn er 4 over. Boeken gaat per e-mail, geld terug kan niet.
+- **Villa Kamose** (Luxor, ongeveer 6 min 20 s): Vier nachten van 30 juli tot 3 augustus met volpension, 10.000 dollar per suite voor één of twee personen. Er zijn twee suites over. De vier andere huizen van hetzelfde aanbod zijn vol.
+- **Royal Nile Villas** (Luxor, ongeveer 6 min 20 s): Minstens vier nachten, met alle maaltijden en vervoer van en naar het vliegveld. Een kwart betaalt u vooraf en krijgt u niet terug. De prijs is op aanvraag.
+- **Luxor Best Tours & Flats** (Luxor, ongeveer 6 min 20 s): Een appartement op de oostoever voor twee, van 1.500 dollar voor één nacht tot 3.900 voor vier, tussen 30 juli en 6 augustus. Vervoer van het vliegveld, een diner op de Nijl en een begeleide waarneming horen erbij. De helft betaalt u vooraf en krijgt u niet terug.
+- **Qena University Guest House** (Qena, ongeveer 6 min 10 s): Het Egyptische sterrenkunde-instituut biedt hier tot drie nachten aan, 31 juli tot 3 augustus, met alle maaltijden en een plek om te kijken bij de universiteit of de tempel van Dendera. De prijslijst per persoon noemt 750 dollar per nacht in een tweepersoonskamer. Aanmelden kan tot 30 juni 2027 of tot het vol is.
+- **Beit Al Madina** (Luxor, ongeveer 6 min 20 s): Een verblijf voor de eclips met uitzicht vanaf het dakterras, rondleidingen langs tempels en Egyptisch eten.
+- **Rohanou Beach Resort** (El Quseir): Houdt tien kamers vrij voor de eclips.
+- **Sunset Rental** (Sotogrande, ongeveer 4 min 10 s): Appartementen in Sotogrande en Manilva, op de eigen website aangeboden voor 31 juli tot 2 augustus.
+- **Inmatur** (Cádiz, 2 min 55 s): Zegt plaats te hebben voor de eclips: een loft met twee slaapkamers in Cádiz, 500 m van het strand, en een appartement met drie slaapkamers in San Fernando.
+- **Villas Colores** (Salobreña, ongeveer 1 min 40 s): Raadt aan de week rond 2 augustus vroeg te boeken.
+- **Casa Andaluza** (Conil de la Frontera, 4 min 1 s): Zegt niet tot de laatste weken te wachten met boeken.
+- **Hostal Trafalgar** (Barbate, 4 min 16 s): Verwacht een drukke augustus en raadt aan ruim van tevoren naar een kamer te vragen.
+- **Villa Flamenca** (Nerja, 1 min 38 s): Raadt aan het verblijf op tijd te regelen. Dezelfde eigenaar heeft Villa Frigiliana, hogerop de heuvel.
+- **Tarifa Cozy House** (Tarifa, 4 min 38 s): Raadt aan de nacht ervoor in Tarifa te slapen en op tijd te boeken.
+- **Victory Suites** (Gibraltar, ongeveer 4 min 30 s): Waarschuwt dat Gibraltar heel weinig kamers heeft en dat op delen van de westelijke helling de Rots zelf de zon verbergt.
+
 ## Voordat u boekt
 
 **Ik heb al een kamer in Málaga. Kan ik langer in het donker staan?** Ja. De voorstadstrein C-1 rijdt langs de kust naar Torremolinos, Benalmádena en Fuengirola, waar het tot 3 min 10 s donker blijft. Vertrek vroeg, u bent niet de enige.
