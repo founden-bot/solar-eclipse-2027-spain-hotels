@@ -66,6 +66,32 @@ The same shadow goes on over Morocco, Tunisia and Egypt. On 27 December 2026 we 
 
 [Luxor, Tunisia and Morocco in full, with the names of the hotels](LUXOR-TUNISIA-MOROCCO.md)
 
+## Places that offer or write about these nights on their own websites
+
+We opened the websites of 693 places to stay under the path and found 21 that write about these nights. This is what each said on 30 December 2026. Some sell the eclipse only themselves, so a booking site can show nothing where they still have a room.
+
+- **Boat Haus** (La Línea de la Concepción, 4 min 23 s): Floating houses in the marina: 10 of the 20 are still free for the night of 1 August. Breakfast, parking and certified glasses are included, and half board can be added.
+- **Hotel Salobreña** (Salobreña, about 1 min 40 s): A package for two at €554: the nights of 1 and 2 August in a double room, a dinner, a special breakfast and certified glasses. For one person it is €357.
+- **Casa Lunarito** (Vejer de la Frontera, 4 min 5 s): Takes eclipse bookings on its own website and promises its best price there. A drink on its terraces is included, and another terrace can be hired for telescopes.
+- **Hotel Alborán** (Algeciras, 4 min 27 s): Takes bookings for the eclipse only through its own website.
+- **El Tambor del Llano** (Grazalema, about 50 s): Two nights around 2 August for a small group, with an astronomy guide, good food and music at sunset. The programme is on its website.
+- **Villa El Sueño Blanco** (Salobreña, about 1 min 40 s): The whole villa for the week from 31 July to 7 August at €4,950.
+- **Al Wadi** (Luxor, about 6 min 20 s): Four nights from 30 July to 3 August with full board and guided tours, from €6,800 for two. Of its 22 rooms 4 are left. Booked by e-mail and not refundable.
+- **Villa Kamose** (Luxor, about 6 min 20 s): Four nights from 30 July to 3 August with full board, at $10,000 a suite for one or two people. Two suites are left. The other four houses sold with it are full.
+- **Royal Nile Villas** (Luxor, about 6 min 20 s): At least four nights, with all meals and airport transfers. A quarter is paid in advance and not refunded. The price is given on request.
+- **Luxor Best Tours & Flats** (Luxor, about 6 min 20 s): A flat on the east bank for two, from $1,500 for one night to $3,900 for four, between 30 July and 6 August. Airport transfers, a dinner on the Nile and a guided viewing are included. Half is paid in advance and not refunded.
+- **Qena University Guest House** (Qena, about 6 min 10 s): Egypt's astronomy institute offers up to three nights here, 31 July to 3 August, with all meals and a place to watch at the university or Dendera Temple. Its price list per person has a double room at $750 a night. Registration is open until 30 June 2027 or until it is full.
+- **Beit Al Madina** (Luxor, about 6 min 20 s): An eclipse stay with viewing from its roof terrace, guided temple visits and Egyptian food.
+- **Rohanou Beach Resort** (El Quseir): Keeps ten rooms aside for the eclipse.
+- **Sunset Rental** (Sotogrande, about 4 min 10 s): Flats in Sotogrande and Manilva, offered for 31 July to 2 August on its own website.
+- **Inmatur** (Cádiz, 2 min 55 s): Says it has room for the eclipse: a loft with two bedrooms in Cádiz, 500 m from the beach, and a flat with three bedrooms in San Fernando.
+- **Villas Colores** (Salobreña, about 1 min 40 s): Asks guests to book the week around 2 August early.
+- **Casa Andaluza** (Conil de la Frontera, 4 min 1 s): Says not to leave the booking until the last weeks.
+- **Hostal Trafalgar** (Barbate, 4 min 16 s): Expects a busy August and advises asking for a room well in advance.
+- **Villa Flamenca** (Nerja, 1 min 38 s): Advises arranging your stay in advance. The same owner runs Villa Frigiliana, up the hill.
+- **Tarifa Cozy House** (Tarifa, 4 min 38 s): Advises sleeping in Tarifa the night before and booking in advance.
+- **Victory Suites** (Gibraltar, about 4 min 30 s): Warns that Gibraltar has very few rooms, and that on parts of the western slope the Rock itself hides the Sun.
+
 ## Hotels that had a room, by name
 
 Up to eight in each place, the ones guests rate best first, with free cancellation where we saw it offered. The first link opens them on these nights, the second a map of what can be booked there today, with prices.
@@ -93,6 +119,8 @@ Up to eight in each place, the ones guests rate best first, with free cancellati
 **I already have a room in Málaga. Can I see more of it?** Yes. The C-1 suburban train runs along the coast to Torremolinos, Benalmádena and Fuengirola, where it stays dark for up to 3 min 10 s. Leave early: you will not be the only one.
 
 **Can I stay in Seville or Granada?** You can sleep there, but it will not go dark: the Moon covers 98% of the Sun's width in Seville and 99% in Granada. You would have to travel into the path that morning. Jerez and Ronda are inside it.
+
+**Why does another list of ours say 1 of 11 for Málaga?** It answers another question. That list follows eleven small hotels near the centre, one by one, and on 23 December 2026 one of them had a room. The table above counts every hotel within 10 km, large ones and chains too.
 
 **Why does a hotel show no room?** Not always because it is full. In August 2026 the hoteliers' association of Cádiz said some hotels had blocked the eclipse nights and not put them on sale yet. Some luxury hotels sell only five nights: try 1 to 6 August, or write to the hotel.
 
