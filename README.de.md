@@ -60,6 +60,32 @@ Derselbe Schatten zieht weiter über Marokko, Tunesien und Ägypten. Am 27. Deze
 | Chefchaouen, Marokko | 4 Min. 15 s | 1 |
 | Gabès, Tunesien | 4 Min. 05 s | keine |
 
+## Was Unterkünfte auf ihrer eigenen Website sagen
+
+Wir haben die Websites von 693 Unterkünften in der Zone geöffnet und 21 gefunden, die über diese Nächte schreiben. Das stand dort am 30. Dezember 2026. Manche verkaufen die Finsternis nur selbst. Dann zeigt ein Buchungsportal nichts, obwohl noch ein Zimmer frei ist.
+
+- **Boat Haus** (La Línea de la Concepción, 4 min 23 s): Schwimmende Häuser in der Marina: 10 von 20 sind für die Nacht vom 1. auf den 2. August noch frei. Frühstück, Parkplatz und geprüfte Brillen sind dabei, Halbpension kommt auf Wunsch dazu.
+- **Hotel Salobreña** (Salobreña, etwa 1 min 40 s): Ein Paket für zwei zu 554 €: die Nächte vom 1. und 2. August im Doppelzimmer, ein Abendessen, ein besonderes Frühstück und geprüfte Brillen. Für eine Person 357 €.
+- **Casa Lunarito** (Vejer de la Frontera, 4 min 5 s): Nimmt Buchungen für die Finsternis auf der eigenen Website an und verspricht dort den besten Preis. Ein Getränk auf den Terrassen gehört dazu, eine weitere Terrasse lässt sich für Teleskope mieten.
+- **Hotel Alborán** (Algeciras, 4 min 27 s): Nimmt Buchungen für die Finsternis nur über die eigene Website an.
+- **El Tambor del Llano** (Grazalema, etwa 50 s): Zwei Nächte um den 2. August für eine kleine Gruppe, mit Astronomieführer, gutem Essen und Musik zum Sonnenuntergang. Das Programm steht auf der Website.
+- **Villa El Sueño Blanco** (Salobreña, etwa 1 min 40 s): Die ganze Villa für die Woche vom 31. Juli bis 7. August zu 4.950 €.
+- **Al Wadi** (Luxor, etwa 6 min 20 s): Vier Nächte vom 30. Juli bis 3. August mit Vollpension und geführten Touren, ab 6.800 € für zwei. Von 22 Zimmern sind 4 übrig. Buchung per E-Mail, keine Erstattung.
+- **Villa Kamose** (Luxor, etwa 6 min 20 s): Vier Nächte vom 30. Juli bis 3. August mit Vollpension, 10.000 US-Dollar je Suite für eine oder zwei Personen. Zwei Suiten sind übrig. Die vier anderen Häuser desselben Angebots sind ausverkauft.
+- **Royal Nile Villas** (Luxor, etwa 6 min 20 s): Mindestens vier Nächte, mit allen Mahlzeiten und Flughafentransfer. Ein Viertel wird vorab bezahlt und nicht erstattet. Den Preis gibt es auf Anfrage.
+- **Luxor Best Tours & Flats** (Luxor, etwa 6 min 20 s): Eine Wohnung am Ostufer für zwei, von 1.500 US-Dollar für eine Nacht bis 3.900 für vier, zwischen 30. Juli und 6. August. Flughafentransfer, ein Abendessen auf dem Nil und eine geführte Beobachtung gehören dazu. Die Hälfte wird vorab bezahlt und nicht erstattet.
+- **Qena University Guest House** (Qena, etwa 6 min 10 s): Ägyptens Astronomie-Institut bietet hier bis zu drei Nächte an, 31. Juli bis 3. August, mit allen Mahlzeiten und einem Platz zum Beobachten an der Universität oder am Tempel von Dendera. Die Preisliste je Person nennt 750 US-Dollar pro Nacht im Doppelzimmer. Anmeldung bis 30. Juni 2027 oder bis alles voll ist.
+- **Beit Al Madina** (Luxor, etwa 6 min 20 s): Ein Aufenthalt zur Finsternis mit Blick von der Dachterrasse, geführten Tempelbesuchen und ägyptischem Essen.
+- **Rohanou Beach Resort** (El Quseir): Hält zehn Zimmer für die Finsternis zurück.
+- **Sunset Rental** (Sotogrande, etwa 4 min 10 s): Wohnungen in Sotogrande und Manilva, auf der eigenen Website für den 31. Juli bis 2. August angeboten.
+- **Inmatur** (Cádiz, 2 min 55 s): Hat nach eigenen Angaben zur Finsternis etwas frei: ein Loft mit zwei Schlafzimmern in Cádiz, 500 m vom Strand, und eine Wohnung mit drei Schlafzimmern in San Fernando.
+- **Villas Colores** (Salobreña, etwa 1 min 40 s): Rät, die Woche um den 2. August früh zu buchen.
+- **Casa Andaluza** (Conil de la Frontera, 4 min 1 s): Rät, mit der Buchung nicht bis zu den letzten Wochen zu warten.
+- **Hostal Trafalgar** (Barbate, 4 min 16 s): Erwartet einen vollen August und rät, früh nach einem Zimmer zu fragen.
+- **Villa Flamenca** (Nerja, 1 min 38 s): Rät, den Aufenthalt früh zu planen. Zum selben Haus gehört die Villa Frigiliana oben am Berg.
+- **Tarifa Cozy House** (Tarifa, 4 min 38 s): Rät, schon die Nacht davor in Tarifa zu schlafen und früh zu buchen.
+- **Victory Suites** (Gibraltar, etwa 4 min 30 s): Warnt, dass Gibraltar nur sehr wenige Zimmer hat und dass an Teilen des Westhangs der Felsen selbst die Sonne verdeckt.
+
 ## Vor der Buchung
 
 **Ich habe schon ein Zimmer in Málaga. Kann ich länger im Dunkeln stehen?** Ja. Die Vorortbahn C-1 fährt an der Küste entlang nach Torremolinos, Benalmádena und Fuengirola. Dort bleibt es bis zu 3 Min. 10 s dunkel. Fahren Sie früh los, Sie werden nicht allein sein.
