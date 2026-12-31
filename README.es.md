@@ -1,45 +1,53 @@
 # Eclipse solar del 2 de agosto de 2027 en España: minutos de oscuridad y hoteles libres, localidad por localidad
 
-Lunes 2 de agosto de 2027, a oscuras entre las 10:45 y las 10:52 de la mañana aproximadamente.
+Lunes 2 de agosto de 2027. Elige una localidad para ver el horario del eclipse y buscar alojamiento.
 
-**El 26 de diciembre de 2026 buscamos habitación en 26 localidades para las noches del 1 al 3 de agosto: 73 hoteles aún tenían una, repartidos en 17 localidades. En las otras 9 no quedaba ningún hotel.** Más de 3 minutos a oscuras y algún hotel libre: Tarifa (1), Barbate (1), Vejer de la Frontera (1), Conil de la Frontera (1), Estepona (3), Chiclana de la Frontera (2), Marbella (1), Fuengirola (2). Apartamentos, casas y hostales libres: 921.
+[**Compara 105 municipios en el mapa del eclipse**](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=readme-es&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-tarifa)
+
+Consultamos hoteles en 26 municipios. Una casilla vacía indica que no hicimos la consulta. Un cero indica que en ese momento ningún hotel mostraba habitaciones disponibles.
+
+[Horarios locales y alojamientos (CSV)](https://boutiqo.co/events/eclipse-2027/es/towns.csv) · [GeoJSON](eclipse.geojson) · [KML](https://raw.githubusercontent.com/founden-bot/solar-eclipse-2027-spain-hotels/main/eclipse.kml)
+
+© Instituto Geográfico Nacional de España (ign.es, 2025) · Boutiqo · CC BY 4.0
+
+**El 26 de diciembre de 2026 encontramos 73 hoteles con habitación para dos del 1 al 3 de agosto en 17 de las 26 localidades. En las otras 9 no encontramos hoteles con disponibilidad para esas fechas.** El eclipse será total durante más de tres minutos en las siguientes localidades donde encontramos habitación. Entre paréntesis figura el número de hoteles. Tarifa (1), Barbate (1), Vejer de la Frontera (1), Conil de la Frontera (1), Estepona (3), Chiclana de la Frontera (2), Marbella (1), Fuengirola (2). El 25 de diciembre de 2026 también encontramos 921 apartamentos, casas y hostales.
 
 Lista elaborada por Boutiqo (https://boutiqo.co), un comparador de hoteles pequeños en Europa, a partir de sus propias comprobaciones. Al final explicamos cómo lo miramos.
 
-Los hoteles por su nombre, con un enlace a esas noches (página en inglés): **https://boutiqo.co/events/solar-eclipse-2027-spain**
+[Ver los alojamientos por nombre y consultar las fechas](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana)
 
-**Habitaciones y precios de hoy**, localidad por localidad, hoteles y casas, en un mapa (página en inglés): **https://boutiqo.co/events/solar-eclipse-2027-spain#prices**
+[Comparar el horario del eclipse y buscar alojamiento en el mapa](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana#prices)
 
 [English](README.md) | [Deutsch](README.de.md) | Español | [Français](README.fr.md) | [Nederlands](README.nl.md)
 
 | Localidad | Oscuridad total | Empieza | Hoteles con habitación | Apartamentos, casas y hostales |
 |---|---:|---:|---:|---:|
-| Ceuta | 4 min 49 s | 10:45:23 | ninguno | 1 |
-| Tarifa | 4 min 38 s | 10:45:11 | 1 | 12 |
-| Melilla | 4 min 34 s | 10:48:15 | ninguno | ninguno |
-| Algeciras | 4 min 27 s | 10:45:29 | ninguno | 16 |
-| La Línea de la Concepción | 4 min 23 s | 10:45:39 | ninguno | 3 |
-| Los Barrios | 4 min 19 s | 10:45:31 | ninguno | ninguno |
-| San Roque | 4 min 17 s | 10:45:40 | ninguno | 1 |
-| Barbate | 4 min 16 s | 10:45:03 | 1 | 14 |
-| Vejer de la Frontera | 4 min 05 s | 10:45:06 | 1 | 25 |
-| Conil de la Frontera | 4 min 01 s | 10:45:01 | 1 | 39 |
-| Estepona | 3 min 37 s | 10:46:21 | 3 | 31 |
-| Casares | 3 min 31 s | 10:46:15 | ninguno | ninguno |
-| Chiclana de la Frontera | 3 min 29 s | 10:45:16 | 2 | 33 |
-| Marbella | 3 min 17 s | 10:46:51 | 1 | 39 |
-| San Fernando | 3 min 15 s | 10:45:20 | ninguno | 3 |
-| Fuengirola | 3 min 10 s | 10:47:14 | 2 | 17 |
-| Cádiz | 2 min 55 s | 10:45:26 | 6 | 42 |
-| Benalmádena | 2 min 51 s | 10:47:28 | 2 | 38 |
-| Mijas | 2 min 50 s | 10:47:23 | 2 | 3 |
-| Torremolinos | 2 min 41 s | 10:47:39 | 2 | 51 |
-| El Puerto de Santa María | 2 min 24 s | 10:45:47 | 6 | 54 |
-| Rota | 2 min 11 s | 10:45:45 | ninguno | 4 |
-| Málaga | 1 min 49 s | 10:48:12 | 29 | 414 |
-| Nerja | 1 min 38 s | 10:48:57 | 1 | 31 |
-| Jerez de la Frontera | 1 min 22 s | 10:46:27 | 8 | 32 |
-| Ronda | 1 min 19 s | 10:47:34 | 5 | 18 |
+| [Ceuta](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana#prices-ceuta) | 4 min 49 s | 10:45:23 | ninguno | 1 |
+| [Tarifa](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana#prices-tarifa) | 4 min 38 s | 10:45:11 | 1 | 12 |
+| [Melilla](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana#prices-melilla) | 4 min 34 s | 10:48:15 | ninguno | ninguno |
+| [Algeciras](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana#prices-algeciras) | 4 min 27 s | 10:45:29 | ninguno | 16 |
+| [La Línea de la Concepción](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana#prices-la-linea) | 4 min 23 s | 10:45:39 | ninguno | 3 |
+| [Los Barrios](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana#prices-los-barrios) | 4 min 19 s | 10:45:31 | ninguno | ninguno |
+| [San Roque](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana#prices-san-roque) | 4 min 17 s | 10:45:40 | ninguno | 1 |
+| [Barbate](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana#prices-barbate) | 4 min 16 s | 10:45:03 | 1 | 14 |
+| [Vejer de la Frontera](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana#prices-vejer) | 4 min 05 s | 10:45:06 | 1 | 25 |
+| [Conil de la Frontera](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana#prices-conil) | 4 min 01 s | 10:45:01 | 1 | 39 |
+| [Estepona](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana#prices-estepona) | 3 min 37 s | 10:46:21 | 3 | 31 |
+| [Casares](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana#prices-casares) | 3 min 31 s | 10:46:15 | ninguno | ninguno |
+| [Chiclana de la Frontera](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana#prices-chiclana) | 3 min 29 s | 10:45:16 | 2 | 33 |
+| [Marbella](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana#prices-marbella) | 3 min 17 s | 10:46:51 | 1 | 39 |
+| [San Fernando](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana#prices-san-fernando) | 3 min 15 s | 10:45:20 | ninguno | 3 |
+| [Fuengirola](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana#prices-fuengirola) | 3 min 10 s | 10:47:14 | 2 | 17 |
+| [Cádiz](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana#prices-cadiz) | 2 min 55 s | 10:45:26 | 6 | 42 |
+| [Benalmádena](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana#prices-benalmadena) | 2 min 51 s | 10:47:28 | 2 | 38 |
+| [Mijas](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana#prices-mijas) | 2 min 50 s | 10:47:23 | 2 | 3 |
+| [Torremolinos](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana#prices-torremolinos) | 2 min 41 s | 10:47:39 | 2 | 51 |
+| [El Puerto de Santa María](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana#prices-el-puerto) | 2 min 24 s | 10:45:47 | 6 | 54 |
+| [Rota](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana#prices-rota) | 2 min 11 s | 10:45:45 | ninguno | 4 |
+| [Málaga](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana#prices-malaga) | 1 min 49 s | 10:48:12 | 29 | 414 |
+| [Nerja](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana#prices-nerja) | 1 min 38 s | 10:48:57 | 1 | 31 |
+| [Jerez de la Frontera](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana#prices-jerez) | 1 min 22 s | 10:46:27 | 8 | 32 |
+| [Ronda](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana#prices-ronda) | 1 min 19 s | 10:47:34 | 5 | 18 |
 
 ## Fuera de España: Egipto, Túnez y Marruecos
 
@@ -98,6 +106,6 @@ Abrimos las webs de 693 alojamientos dentro de la franja y encontramos 21 que ha
 
 El 26 de diciembre de 2026 abrimos los resultados de Booking.com de cada localidad, para dos adultos en una habitación en esas noches, y contamos los hoteles con habitación libre. Para cada localidad solo cuentan los hoteles a un máximo de 10 km del centro. Los apartamentos, casas y hostales son la cifra de Booking.com para todo lo demás, leída el 25 de diciembre de 2026. Nada es una estimación. Las cifras cambian cada día, y algunos hoteles solo venden en su propia web o aún no han abierto esas noches.
 
-Horas de cada localidad: Instituto Geográfico Nacional. En Gibraltar, que no figura en la tabla española, tampoco quedaba ningún hotel.
+El Instituto Geográfico Nacional calcula el horario para un punto de referencia de cada localidad. La hora y la duración pueden variar en tu alojamiento.
 
 La misma tabla en un archivo: [`towns.csv`](towns.csv). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es): uso libre citando a Boutiqo (https://boutiqo.co) como fuente.

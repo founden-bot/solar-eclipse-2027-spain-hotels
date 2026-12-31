@@ -1,8 +1,16 @@
-# Solar eclipse of 2 August 2027 in Spain: totality and hotel rooms left, town by town
+# Spain’s total solar eclipse on 2 August 2027, town by town
 
-Monday 2 August 2027, dark from about 10:45 to 10:52 in the morning, local time.
+English | [Deutsch](README.de.md) | [Español](README.es.md) | [Français](README.fr.md) | [Nederlands](README.nl.md)
 
-**On 26 December 2026 we looked in 26 towns for the nights of 1 to 3 August: 73 hotels still had a room (72 on 23 December), in 17 of them. The other 9 towns had no hotel left.** More than 3 minutes of darkness and a hotel with a room: Tarifa (1), Barbate (1), Vejer de la Frontera (1), Conil de la Frontera (1), Estepona (3), Chiclana de la Frontera (2), Marbella (1), Fuengirola (2). Apartments, holiday homes and guest houses with a room: 921.
+[**Compare 105 towns on the eclipse map**](https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=readme-en&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-tarifa)
+
+We checked hotels in 26 towns. A blank means we did not check. Zero means no hotel showed a room on the day we looked.
+
+[Local times and stays (CSV)](https://boutiqo.co/events/eclipse-2027/en/towns.csv) · [GeoJSON](eclipse.geojson) · [KML](https://raw.githubusercontent.com/founden-bot/solar-eclipse-2027-spain-hotels/main/eclipse.kml)
+
+© Instituto Geográfico Nacional de España (ign.es, 2025) · Boutiqo · CC BY 4.0
+
+**On 26 December 2026 we found 73 hotels with a room for two from 1 to 3 August (72 on 23 December), in 17 of 26 towns. No hotel showed a room in the other 9 towns.** These towns with hotel availability at the time get more than three minutes of totality. The figures in brackets count hotels. Tarifa (1), Barbate (1), Vejer de la Frontera (1), Conil de la Frontera (1), Estepona (3), Chiclana de la Frontera (2), Marbella (1), Fuengirola (2). On 25 December 2026 we also found 921 apartments, holiday homes and guest houses.
 
 Made by Boutiqo (https://boutiqo.co), a comparison site for small hotels in Europe, from its own checks. How we checked is at the end.
 
@@ -10,40 +18,38 @@ The hotels that had a room, by name, with links to their dates: **https://boutiq
 
 **Prices** are not written here, because they change by the hour. Today's rooms and prices, town by town, hotels and holiday homes: **https://boutiqo.co/events/solar-eclipse-2027-spain#prices**
 
-The same list in: [Deutsch](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien) | [Français](https://boutiqo.co/fr/evenements/eclipse-solaire-2027-espagne) | [Nederlands](https://boutiqo.co/nl/evenementen/zonsverduistering-2027-spanje)
-
-This page: English | [Deutsch](README.de.md) | [Español](README.es.md) | [Français](README.fr.md) | [Nederlands](README.nl.md)
+The same list in: [Deutsch](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien) | [Français](https://boutiqo.co/fr/evenements/eclipse-solaire-2027-espagne) | [Nederlands](https://boutiqo.co/nl/evenementen/zonsverduistering-2027-spanje) | [Español](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana)
 
 ![Solar eclipse 2027 in Spain: towns with hotels left](https://raw.githubusercontent.com/founden-bot/small-hotels-europe-open-data/main/images/solar-eclipse-2027-spain-hotels-left.png)
 
 | Town | Totality | Starts | Hotels with a room | Apartments, homes, guest houses |
 |---|---:|---:|---:|---:|
-| Ceuta | 4 min 49 s | 10:45:23 | none | 1 |
-| Tarifa | 4 min 38 s | 10:45:11 | 1 | 12 |
-| Melilla | 4 min 34 s | 10:48:15 | none | none |
-| Algeciras | 4 min 27 s | 10:45:29 | none | 16 |
-| La Línea de la Concepción | 4 min 23 s | 10:45:39 | none | 3 |
-| Los Barrios | 4 min 19 s | 10:45:31 | none | none |
-| San Roque | 4 min 17 s | 10:45:40 | none | 1 |
-| Barbate | 4 min 16 s | 10:45:03 | 1 | 14 |
-| Vejer de la Frontera | 4 min 05 s | 10:45:06 | 1 | 25 |
-| Conil de la Frontera | 4 min 01 s | 10:45:01 | 1 | 39 |
-| Estepona | 3 min 37 s | 10:46:21 | 3 | 31 |
-| Casares | 3 min 31 s | 10:46:15 | none | none |
-| Chiclana de la Frontera | 3 min 29 s | 10:45:16 | 2 | 33 |
-| Marbella | 3 min 17 s | 10:46:51 | 1 | 39 |
-| San Fernando | 3 min 15 s | 10:45:20 | none | 3 |
-| Fuengirola | 3 min 10 s | 10:47:14 | 2 | 17 |
-| Cádiz | 2 min 55 s | 10:45:26 | 6 | 42 |
-| Benalmádena | 2 min 51 s | 10:47:28 | 2 | 38 |
-| Mijas | 2 min 50 s | 10:47:23 | 2 | 3 |
-| Torremolinos | 2 min 41 s | 10:47:39 | 2 | 51 |
-| El Puerto de Santa María | 2 min 24 s | 10:45:47 | 6 | 54 |
-| Rota | 2 min 11 s | 10:45:45 | none | 4 |
-| Málaga | 1 min 49 s | 10:48:12 | 29 | 414 |
-| Nerja | 1 min 38 s | 10:48:57 | 1 | 31 |
-| Jerez de la Frontera | 1 min 22 s | 10:46:27 | 8 | 32 |
-| Ronda | 1 min 19 s | 10:47:34 | 5 | 18 |
+| [Ceuta](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-ceuta) | 4 min 49 s | 10:45:23 | none | 1 |
+| [Tarifa](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-tarifa) | 4 min 38 s | 10:45:11 | 1 | 12 |
+| [Melilla](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-melilla) | 4 min 34 s | 10:48:15 | none | none |
+| [Algeciras](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-algeciras) | 4 min 27 s | 10:45:29 | none | 16 |
+| [La Línea de la Concepción](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-la-linea) | 4 min 23 s | 10:45:39 | none | 3 |
+| [Los Barrios](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-los-barrios) | 4 min 19 s | 10:45:31 | none | none |
+| [San Roque](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-san-roque) | 4 min 17 s | 10:45:40 | none | 1 |
+| [Barbate](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-barbate) | 4 min 16 s | 10:45:03 | 1 | 14 |
+| [Vejer de la Frontera](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-vejer) | 4 min 05 s | 10:45:06 | 1 | 25 |
+| [Conil de la Frontera](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-conil) | 4 min 01 s | 10:45:01 | 1 | 39 |
+| [Estepona](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-estepona) | 3 min 37 s | 10:46:21 | 3 | 31 |
+| [Casares](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-casares) | 3 min 31 s | 10:46:15 | none | none |
+| [Chiclana de la Frontera](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-chiclana) | 3 min 29 s | 10:45:16 | 2 | 33 |
+| [Marbella](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-marbella) | 3 min 17 s | 10:46:51 | 1 | 39 |
+| [San Fernando](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-san-fernando) | 3 min 15 s | 10:45:20 | none | 3 |
+| [Fuengirola](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-fuengirola) | 3 min 10 s | 10:47:14 | 2 | 17 |
+| [Cádiz](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-cadiz) | 2 min 55 s | 10:45:26 | 6 | 42 |
+| [Benalmádena](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-benalmadena) | 2 min 51 s | 10:47:28 | 2 | 38 |
+| [Mijas](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-mijas) | 2 min 50 s | 10:47:23 | 2 | 3 |
+| [Torremolinos](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-torremolinos) | 2 min 41 s | 10:47:39 | 2 | 51 |
+| [El Puerto de Santa María](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-el-puerto) | 2 min 24 s | 10:45:47 | 6 | 54 |
+| [Rota](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-rota) | 2 min 11 s | 10:45:45 | none | 4 |
+| [Málaga](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-malaga) | 1 min 49 s | 10:48:12 | 29 | 414 |
+| [Nerja](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-nerja) | 1 min 38 s | 10:48:57 | 1 | 31 |
+| [Jerez de la Frontera](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-jerez) | 1 min 22 s | 10:46:27 | 8 | 32 |
+| [Ronda](https://boutiqo.co/events/solar-eclipse-2027-spain#prices-ronda) | 1 min 19 s | 10:47:34 | 5 | 18 |
 
 ## Outside Spain: Egypt, Tunisia and Morocco
 
@@ -128,7 +134,7 @@ Up to eight in each place, the ones guests rate best first, with free cancellati
 
 On 26 December 2026 we opened Booking.com's results for each town, for two adults in one room on the nights above, and wrote down how many hotels had a room. Only hotels at most 10 km from the centre count for a town. The apartments, homes and guest houses are its count of everything else, read on 25 December 2026. Nothing here is estimated. The numbers change every day, and some hotels sell rooms only on their own site or have not opened these dates yet, so a low number does not always mean full.
 
-Times per town: Instituto Geográfico Nacional. Gibraltar, which the Spanish table leaves out, had no hotel with a room either.
+Times are from Spain’s Instituto Geográfico Nacional for each town’s reference point. At your hotel, the time and duration may differ.
 
 The same table as a file: [`towns.csv`](towns.csv). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use it for anything and name Boutiqo (https://boutiqo.co) as the source.
 

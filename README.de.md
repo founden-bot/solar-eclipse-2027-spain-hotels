@@ -1,8 +1,16 @@
 # Sonnenfinsternis am 2. August 2027 in Spanien: Dauer der Dunkelheit und freie Hotels, Ort für Ort
 
-Montag, 2. August 2027, dunkel von etwa 10:45 bis 10:52 Uhr morgens Ortszeit.
+Montag, 2. August 2027. Wählen Sie einen Ort, um die Ortszeiten zu sehen und nach einer Unterkunft zu suchen.
 
-**Am 26. Dezember 2026 haben wir in 26 Orten nach Zimmern vom 1. bis 3. August gesucht: 73 Hotels hatten noch eines, verteilt auf 17 Orte. In den anderen 9 Orten war kein Hotel mehr frei.** Mehr als 3 Minuten dunkel und noch ein Hotel frei: Tarifa (1), Barbate (1), Vejer de la Frontera (1), Conil de la Frontera (1), Estepona (3), Chiclana de la Frontera (2), Marbella (1), Fuengirola (2). Freie Ferienwohnungen, Ferienhäuser und Pensionen: 921.
+[**105 Orte auf der Karte zur Sonnenfinsternis vergleichen**](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=readme-de&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-tarifa)
+
+Wir haben in 26 Orten nach Hotels gesucht. Ein leeres Feld bedeutet, dass wir dort nicht gesucht haben. Bei einer Null zeigte zum Zeitpunkt der Suche kein Hotel ein freies Zimmer an.
+
+[Ortszeiten und Unterkünfte (CSV)](https://boutiqo.co/events/eclipse-2027/de/towns.csv) · [GeoJSON](eclipse.geojson) · [KML](https://raw.githubusercontent.com/founden-bot/solar-eclipse-2027-spain-hotels/main/eclipse.kml)
+
+© Instituto Geográfico Nacional de España (ign.es, 2025) · Boutiqo · CC BY 4.0
+
+**Am 26. Dezember 2026 zeigten 73 Hotels in 17 von 26 Orten freie Zimmer für den 1. bis 3. August. In den übrigen 9 Orten fanden wir kein freies Hotelzimmer.** In diesen Orten mit freien Hotelzimmern dauert die totale Phase über drei Minuten. In Klammern steht die Zahl der Hotels. Tarifa (1), Barbate (1), Vejer de la Frontera (1), Conil de la Frontera (1), Estepona (3), Chiclana de la Frontera (2), Marbella (1), Fuengirola (2). Am 25. Dezember 2026 fanden wir außerdem 921 Ferienwohnungen, Ferienhäuser und Pensionen.
 
 Zusammengestellt von Boutiqo (https://boutiqo.co), einer Vergleichsseite für kleine Hotels in Europa, aus eigenen Prüfungen. Wie wir nachgesehen haben, steht am Ende.
 
@@ -14,32 +22,32 @@ Die Hotels mit Namen und einem Link zu diesen Nächten: **https://boutiqo.co/de/
 
 | Ort | Dunkel | Beginn | Hotels mit freiem Zimmer | Ferienwohnungen, Ferienhäuser, Pensionen |
 |---|---:|---:|---:|---:|
-| Ceuta | 4 Min. 49 s | 10:45:23 | keine | 1 |
-| Tarifa | 4 Min. 38 s | 10:45:11 | 1 | 12 |
-| Melilla | 4 Min. 34 s | 10:48:15 | keine | keine |
-| Algeciras | 4 Min. 27 s | 10:45:29 | keine | 16 |
-| La Línea de la Concepción | 4 Min. 23 s | 10:45:39 | keine | 3 |
-| Los Barrios | 4 Min. 19 s | 10:45:31 | keine | keine |
-| San Roque | 4 Min. 17 s | 10:45:40 | keine | 1 |
-| Barbate | 4 Min. 16 s | 10:45:03 | 1 | 14 |
-| Vejer de la Frontera | 4 Min. 05 s | 10:45:06 | 1 | 25 |
-| Conil de la Frontera | 4 Min. 01 s | 10:45:01 | 1 | 39 |
-| Estepona | 3 Min. 37 s | 10:46:21 | 3 | 31 |
-| Casares | 3 Min. 31 s | 10:46:15 | keine | keine |
-| Chiclana de la Frontera | 3 Min. 29 s | 10:45:16 | 2 | 33 |
-| Marbella | 3 Min. 17 s | 10:46:51 | 1 | 39 |
-| San Fernando | 3 Min. 15 s | 10:45:20 | keine | 3 |
-| Fuengirola | 3 Min. 10 s | 10:47:14 | 2 | 17 |
-| Cádiz | 2 Min. 55 s | 10:45:26 | 6 | 42 |
-| Benalmádena | 2 Min. 51 s | 10:47:28 | 2 | 38 |
-| Mijas | 2 Min. 50 s | 10:47:23 | 2 | 3 |
-| Torremolinos | 2 Min. 41 s | 10:47:39 | 2 | 51 |
-| El Puerto de Santa María | 2 Min. 24 s | 10:45:47 | 6 | 54 |
-| Rota | 2 Min. 11 s | 10:45:45 | keine | 4 |
-| Málaga | 1 Min. 49 s | 10:48:12 | 29 | 414 |
-| Nerja | 1 Min. 38 s | 10:48:57 | 1 | 31 |
-| Jerez de la Frontera | 1 Min. 22 s | 10:46:27 | 8 | 32 |
-| Ronda | 1 Min. 19 s | 10:47:34 | 5 | 18 |
+| [Ceuta](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien#prices-ceuta) | 4 Min. 49 s | 10:45:23 | keine | 1 |
+| [Tarifa](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien#prices-tarifa) | 4 Min. 38 s | 10:45:11 | 1 | 12 |
+| [Melilla](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien#prices-melilla) | 4 Min. 34 s | 10:48:15 | keine | keine |
+| [Algeciras](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien#prices-algeciras) | 4 Min. 27 s | 10:45:29 | keine | 16 |
+| [La Línea de la Concepción](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien#prices-la-linea) | 4 Min. 23 s | 10:45:39 | keine | 3 |
+| [Los Barrios](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien#prices-los-barrios) | 4 Min. 19 s | 10:45:31 | keine | keine |
+| [San Roque](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien#prices-san-roque) | 4 Min. 17 s | 10:45:40 | keine | 1 |
+| [Barbate](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien#prices-barbate) | 4 Min. 16 s | 10:45:03 | 1 | 14 |
+| [Vejer de la Frontera](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien#prices-vejer) | 4 Min. 05 s | 10:45:06 | 1 | 25 |
+| [Conil de la Frontera](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien#prices-conil) | 4 Min. 01 s | 10:45:01 | 1 | 39 |
+| [Estepona](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien#prices-estepona) | 3 Min. 37 s | 10:46:21 | 3 | 31 |
+| [Casares](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien#prices-casares) | 3 Min. 31 s | 10:46:15 | keine | keine |
+| [Chiclana de la Frontera](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien#prices-chiclana) | 3 Min. 29 s | 10:45:16 | 2 | 33 |
+| [Marbella](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien#prices-marbella) | 3 Min. 17 s | 10:46:51 | 1 | 39 |
+| [San Fernando](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien#prices-san-fernando) | 3 Min. 15 s | 10:45:20 | keine | 3 |
+| [Fuengirola](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien#prices-fuengirola) | 3 Min. 10 s | 10:47:14 | 2 | 17 |
+| [Cádiz](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien#prices-cadiz) | 2 Min. 55 s | 10:45:26 | 6 | 42 |
+| [Benalmádena](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien#prices-benalmadena) | 2 Min. 51 s | 10:47:28 | 2 | 38 |
+| [Mijas](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien#prices-mijas) | 2 Min. 50 s | 10:47:23 | 2 | 3 |
+| [Torremolinos](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien#prices-torremolinos) | 2 Min. 41 s | 10:47:39 | 2 | 51 |
+| [El Puerto de Santa María](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien#prices-el-puerto) | 2 Min. 24 s | 10:45:47 | 6 | 54 |
+| [Rota](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien#prices-rota) | 2 Min. 11 s | 10:45:45 | keine | 4 |
+| [Málaga](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien#prices-malaga) | 1 Min. 49 s | 10:48:12 | 29 | 414 |
+| [Nerja](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien#prices-nerja) | 1 Min. 38 s | 10:48:57 | 1 | 31 |
+| [Jerez de la Frontera](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien#prices-jerez) | 1 Min. 22 s | 10:46:27 | 8 | 32 |
+| [Ronda](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien#prices-ronda) | 1 Min. 19 s | 10:47:34 | 5 | 18 |
 
 ## Außerhalb Spaniens: Ägypten, Tunesien und Marokko
 
@@ -98,6 +106,6 @@ Wir haben die Websites von 693 Unterkünften in der Zone geöffnet und 21 gefund
 
 Am 26. Dezember 2026 haben wir für jeden Ort die Ergebnisse von Booking.com geöffnet, für zwei Erwachsene in einem Zimmer in diesen Nächten, und die Hotels mit freiem Zimmer gezählt. Zu einem Ort zählen nur Hotels, die höchstens 10 km vom Zentrum entfernt sind. Ferienwohnungen, Ferienhäuser und Pensionen sind die Zahl von Booking.com für alles andere, gelesen am 25. Dezember 2026. Nichts davon ist geschätzt. Die Zahlen ändern sich jeden Tag, und manche Hotels verkaufen nur auf der eigenen Website oder haben diese Nächte noch nicht geöffnet.
 
-Zeiten je Ort: Instituto Geográfico Nacional. In Gibraltar, das in der spanischen Tabelle fehlt, war ebenfalls kein Hotel frei.
+Die Zeiten des Instituto Geográfico Nacional gelten für den jeweiligen Referenzpunkt im Ort. Am Hotel können sie abweichen.
 
 Dieselbe Tabelle als Datei: [`towns.csv`](towns.csv). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de): frei nutzbar mit Boutiqo (https://boutiqo.co) als Quelle.
