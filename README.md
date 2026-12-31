@@ -2,7 +2,7 @@
 
 English | [Deutsch](README.de.md) | [Español](README.es.md) | [Français](README.fr.md) | [Nederlands](README.nl.md)
 
-[**Compare 105 towns on the eclipse map**](https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=readme-en&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-tarifa)
+[**Compare 105 towns on the eclipse map**](https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=readme-en&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-tarifa) · [Choose a town by name](MUNICIPIOS.md)
 
 We checked hotels in 26 towns. A blank means we did not check. Zero means no hotel showed a room on the day we looked.
 

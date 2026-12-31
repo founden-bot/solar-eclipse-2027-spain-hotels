@@ -2,7 +2,7 @@
 
 Maandag 2 augustus 2027. Kies een plaats om de lokale tijden te zien en een verblijf te zoeken.
 
-[**Vergelijk 105 plaatsen op de kaart van de zonsverduistering**](https://boutiqo.co/nl/evenementen/zonsverduistering-2027-spanje?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=readme-nl&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-tarifa)
+[**Vergelijk 105 plaatsen op de kaart van de zonsverduistering**](https://boutiqo.co/nl/evenementen/zonsverduistering-2027-spanje?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=readme-nl&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-tarifa) · [Kies een plaats op naam](MUNICIPIOS.md)
 
 We zochten in 26 plaatsen naar hotels. Een leeg veld betekent dat we daar niet hebben gezocht. Een nul betekent dat geen hotel bij onze controle een vrije kamer liet zien.
 

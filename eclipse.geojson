@@ -16,22 +16,22 @@
       },
       "properties": {
         "title": "Ceuta · 4 min 49 s",
-        "description": "10:45:23 to 10:50:12 local time on 2 August 2027 in Ceuta (Ceuta). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 0. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 1.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-ceuta",
+        "start_local": "10:45:23",
+        "end_local": "10:50:12",
+        "hotels_with_a_room": 0,
+        "hotels_checked_on": "2026-12-26",
         "town": "Ceuta",
         "province_or_city": "Ceuta",
         "date": "2027-08-02",
-        "start_local": "10:45:23",
-        "end_local": "10:50:12",
         "approx_seconds": 289,
         "times_read_on": "2026-12-30",
         "checkin": "2027-08-01",
         "checkout": "2027-08-03",
         "adults": 2,
-        "hotels_with_a_room": 0,
-        "hotels_checked_on": "2026-12-26",
         "other_stays": 1,
-        "other_stays_checked_on": "2026-12-25"
+        "other_stays_checked_on": "2026-12-25",
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-ceuta",
+        "description": "10:45:23 to 10:50:12 local time on 2 August 2027 in Ceuta (Ceuta). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 0. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 1."
       }
     },
     {
@@ -46,22 +46,22 @@
       },
       "properties": {
         "title": "Tarifa · 4 min 38 s",
-        "description": "10:45:11 to 10:49:49 local time on 2 August 2027 in Tarifa (Cádiz). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 1. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 12.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-tarifa",
+        "start_local": "10:45:11",
+        "end_local": "10:49:49",
+        "hotels_with_a_room": 1,
+        "hotels_checked_on": "2026-12-26",
         "town": "Tarifa",
         "province_or_city": "Cádiz",
         "date": "2027-08-02",
-        "start_local": "10:45:11",
-        "end_local": "10:49:49",
         "approx_seconds": 278,
         "times_read_on": "2026-12-30",
         "checkin": "2027-08-01",
         "checkout": "2027-08-03",
         "adults": 2,
-        "hotels_with_a_room": 1,
-        "hotels_checked_on": "2026-12-26",
         "other_stays": 12,
-        "other_stays_checked_on": "2026-12-25"
+        "other_stays_checked_on": "2026-12-25",
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-tarifa",
+        "description": "10:45:11 to 10:49:49 local time on 2 August 2027 in Tarifa (Cádiz). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 1. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 12."
       }
     },
     {
@@ -76,22 +76,22 @@
       },
       "properties": {
         "title": "Melilla · 4 min 34 s",
-        "description": "10:48:15 to 10:52:49 local time on 2 August 2027 in Melilla (Melilla). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 0. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 0.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-melilla",
+        "start_local": "10:48:15",
+        "end_local": "10:52:49",
+        "hotels_with_a_room": 0,
+        "hotels_checked_on": "2026-12-26",
         "town": "Melilla",
         "province_or_city": "Melilla",
         "date": "2027-08-02",
-        "start_local": "10:48:15",
-        "end_local": "10:52:49",
         "approx_seconds": 274,
         "times_read_on": "2026-12-30",
         "checkin": "2027-08-01",
         "checkout": "2027-08-03",
         "adults": 2,
-        "hotels_with_a_room": 0,
-        "hotels_checked_on": "2026-12-26",
         "other_stays": 0,
-        "other_stays_checked_on": "2026-12-25"
+        "other_stays_checked_on": "2026-12-25",
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-melilla",
+        "description": "10:48:15 to 10:52:49 local time on 2 August 2027 in Melilla (Melilla). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 0. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 0."
       }
     },
     {
@@ -106,22 +106,22 @@
       },
       "properties": {
         "title": "Algeciras · 4 min 27 s",
-        "description": "10:45:29 to 10:49:56 local time on 2 August 2027 in Algeciras (Cádiz). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 0. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 16.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-algeciras",
+        "start_local": "10:45:29",
+        "end_local": "10:49:56",
+        "hotels_with_a_room": 0,
+        "hotels_checked_on": "2026-12-26",
         "town": "Algeciras",
         "province_or_city": "Cádiz",
         "date": "2027-08-02",
-        "start_local": "10:45:29",
-        "end_local": "10:49:56",
         "approx_seconds": 267,
         "times_read_on": "2026-12-30",
         "checkin": "2027-08-01",
         "checkout": "2027-08-03",
         "adults": 2,
-        "hotels_with_a_room": 0,
-        "hotels_checked_on": "2026-12-26",
         "other_stays": 16,
-        "other_stays_checked_on": "2026-12-25"
+        "other_stays_checked_on": "2026-12-25",
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-algeciras",
+        "description": "10:45:29 to 10:49:56 local time on 2 August 2027 in Algeciras (Cádiz). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 0. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 16."
       }
     },
     {
@@ -136,22 +136,22 @@
       },
       "properties": {
         "title": "La Línea de la Concepción · 4 min 23 s",
-        "description": "10:45:39 to 10:50:02 local time on 2 August 2027 in La Línea de la Concepción (Cádiz). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 0. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 3.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-la-linea",
+        "start_local": "10:45:39",
+        "end_local": "10:50:02",
+        "hotels_with_a_room": 0,
+        "hotels_checked_on": "2026-12-26",
         "town": "La Línea de la Concepción",
         "province_or_city": "Cádiz",
         "date": "2027-08-02",
-        "start_local": "10:45:39",
-        "end_local": "10:50:02",
         "approx_seconds": 263,
         "times_read_on": "2026-12-30",
         "checkin": "2027-08-01",
         "checkout": "2027-08-03",
         "adults": 2,
-        "hotels_with_a_room": 0,
-        "hotels_checked_on": "2026-12-26",
         "other_stays": 3,
-        "other_stays_checked_on": "2026-12-25"
+        "other_stays_checked_on": "2026-12-25",
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-la-linea",
+        "description": "10:45:39 to 10:50:02 local time on 2 August 2027 in La Línea de la Concepción (Cádiz). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 0. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 3."
       }
     },
     {
@@ -166,22 +166,22 @@
       },
       "properties": {
         "title": "Los Barrios · 4 min 19 s",
-        "description": "10:45:31 to 10:49:50 local time on 2 August 2027 in Los Barrios (Cádiz). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 0. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 0.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-los-barrios",
+        "start_local": "10:45:31",
+        "end_local": "10:49:50",
+        "hotels_with_a_room": 0,
+        "hotels_checked_on": "2026-12-26",
         "town": "Los Barrios",
         "province_or_city": "Cádiz",
         "date": "2027-08-02",
-        "start_local": "10:45:31",
-        "end_local": "10:49:50",
         "approx_seconds": 259,
         "times_read_on": "2026-12-30",
         "checkin": "2027-08-01",
         "checkout": "2027-08-03",
         "adults": 2,
-        "hotels_with_a_room": 0,
-        "hotels_checked_on": "2026-12-26",
         "other_stays": 0,
-        "other_stays_checked_on": "2026-12-25"
+        "other_stays_checked_on": "2026-12-25",
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-los-barrios",
+        "description": "10:45:31 to 10:49:50 local time on 2 August 2027 in Los Barrios (Cádiz). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 0. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 0."
       }
     },
     {
@@ -196,22 +196,22 @@
       },
       "properties": {
         "title": "San Roque · 4 min 17 s",
-        "description": "10:45:40 to 10:49:57 local time on 2 August 2027 in San Roque (Cádiz). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 0. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 1.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-san-roque",
+        "start_local": "10:45:40",
+        "end_local": "10:49:57",
+        "hotels_with_a_room": 0,
+        "hotels_checked_on": "2026-12-26",
         "town": "San Roque",
         "province_or_city": "Cádiz",
         "date": "2027-08-02",
-        "start_local": "10:45:40",
-        "end_local": "10:49:57",
         "approx_seconds": 257,
         "times_read_on": "2026-12-30",
         "checkin": "2027-08-01",
         "checkout": "2027-08-03",
         "adults": 2,
-        "hotels_with_a_room": 0,
-        "hotels_checked_on": "2026-12-26",
         "other_stays": 1,
-        "other_stays_checked_on": "2026-12-25"
+        "other_stays_checked_on": "2026-12-25",
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-san-roque",
+        "description": "10:45:40 to 10:49:57 local time on 2 August 2027 in San Roque (Cádiz). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 0. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 1."
       }
     },
     {
@@ -226,22 +226,22 @@
       },
       "properties": {
         "title": "Barbate · 4 min 16 s",
-        "description": "10:45:03 to 10:49:19 local time on 2 August 2027 in Barbate (Cádiz). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 1. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 14.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-barbate",
+        "start_local": "10:45:03",
+        "end_local": "10:49:19",
+        "hotels_with_a_room": 1,
+        "hotels_checked_on": "2026-12-26",
         "town": "Barbate",
         "province_or_city": "Cádiz",
         "date": "2027-08-02",
-        "start_local": "10:45:03",
-        "end_local": "10:49:19",
         "approx_seconds": 256,
         "times_read_on": "2026-12-30",
         "checkin": "2027-08-01",
         "checkout": "2027-08-03",
         "adults": 2,
-        "hotels_with_a_room": 1,
-        "hotels_checked_on": "2026-12-26",
         "other_stays": 14,
-        "other_stays_checked_on": "2026-12-25"
+        "other_stays_checked_on": "2026-12-25",
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-barbate",
+        "description": "10:45:03 to 10:49:19 local time on 2 August 2027 in Barbate (Cádiz). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 1. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 14."
       }
     },
     {
@@ -256,22 +256,22 @@
       },
       "properties": {
         "title": "Vejer de la Frontera · 4 min 5 s",
-        "description": "10:45:06 to 10:49:11 local time on 2 August 2027 in Vejer de la Frontera (Cádiz). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 1. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 25.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-vejer",
+        "start_local": "10:45:06",
+        "end_local": "10:49:11",
+        "hotels_with_a_room": 1,
+        "hotels_checked_on": "2026-12-26",
         "town": "Vejer de la Frontera",
         "province_or_city": "Cádiz",
         "date": "2027-08-02",
-        "start_local": "10:45:06",
-        "end_local": "10:49:11",
         "approx_seconds": 245,
         "times_read_on": "2026-12-30",
         "checkin": "2027-08-01",
         "checkout": "2027-08-03",
         "adults": 2,
-        "hotels_with_a_room": 1,
-        "hotels_checked_on": "2026-12-26",
         "other_stays": 25,
-        "other_stays_checked_on": "2026-12-25"
+        "other_stays_checked_on": "2026-12-25",
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-vejer",
+        "description": "10:45:06 to 10:49:11 local time on 2 August 2027 in Vejer de la Frontera (Cádiz). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 1. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 25."
       }
     },
     {
@@ -286,22 +286,22 @@
       },
       "properties": {
         "title": "Castellar de la Frontera · 4 min 4 s",
-        "description": "10:45:46 to 10:49:50 local time on 2 August 2027 in Castellar de la Frontera (Cádiz). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-castellar-de-la-frontera",
+        "start_local": "10:45:46",
+        "end_local": "10:49:50",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Castellar de la Frontera",
         "province_or_city": "Cádiz",
         "date": "2027-08-02",
-        "start_local": "10:45:46",
-        "end_local": "10:49:50",
         "approx_seconds": 244,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-castellar-de-la-frontera",
+        "description": "10:45:46 to 10:49:50 local time on 2 August 2027 in Castellar de la Frontera (Cádiz). No accommodation check for this town."
       }
     },
     {
@@ -316,22 +316,22 @@
       },
       "properties": {
         "title": "Conil de la Frontera · 4 min 1 s",
-        "description": "10:45:01 to 10:49:02 local time on 2 August 2027 in Conil de la Frontera (Cádiz). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 1. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 39.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-conil",
+        "start_local": "10:45:01",
+        "end_local": "10:49:02",
+        "hotels_with_a_room": 1,
+        "hotels_checked_on": "2026-12-26",
         "town": "Conil de la Frontera",
         "province_or_city": "Cádiz",
         "date": "2027-08-02",
-        "start_local": "10:45:01",
-        "end_local": "10:49:02",
         "approx_seconds": 241,
         "times_read_on": "2026-12-30",
         "checkin": "2027-08-01",
         "checkout": "2027-08-03",
         "adults": 2,
-        "hotels_with_a_room": 1,
-        "hotels_checked_on": "2026-12-26",
         "other_stays": 39,
-        "other_stays_checked_on": "2026-12-25"
+        "other_stays_checked_on": "2026-12-25",
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-conil",
+        "description": "10:45:01 to 10:49:02 local time on 2 August 2027 in Conil de la Frontera (Cádiz). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 1. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 39."
       }
     },
     {
@@ -346,22 +346,22 @@
       },
       "properties": {
         "title": "San Martín del Tesorillo · 3 min 54 s",
-        "description": "10:45:59 to 10:49:53 local time on 2 August 2027 in San Martín del Tesorillo (Cádiz). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-san-martin-del-tesorillo",
+        "start_local": "10:45:59",
+        "end_local": "10:49:53",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "San Martín del Tesorillo",
         "province_or_city": "Cádiz",
         "date": "2027-08-02",
-        "start_local": "10:45:59",
-        "end_local": "10:49:53",
         "approx_seconds": 234,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-san-martin-del-tesorillo",
+        "description": "10:45:59 to 10:49:53 local time on 2 August 2027 in San Martín del Tesorillo (Cádiz). No accommodation check for this town."
       }
     },
     {
@@ -376,22 +376,22 @@
       },
       "properties": {
         "title": "Benalup-Casas Viejas · 3 min 50 s",
-        "description": "10:45:27 to 10:49:17 local time on 2 August 2027 in Benalup-Casas Viejas (Cádiz). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-benalup-casas-viejas",
+        "start_local": "10:45:27",
+        "end_local": "10:49:17",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Benalup-Casas Viejas",
         "province_or_city": "Cádiz",
         "date": "2027-08-02",
-        "start_local": "10:45:27",
-        "end_local": "10:49:17",
         "approx_seconds": 230,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-benalup-casas-viejas",
+        "description": "10:45:27 to 10:49:17 local time on 2 August 2027 in Benalup-Casas Viejas (Cádiz). No accommodation check for this town."
       }
     },
     {
@@ -406,22 +406,22 @@
       },
       "properties": {
         "title": "Manilva · 3 min 47 s",
-        "description": "10:46:08 to 10:49:55 local time on 2 August 2027 in Manilva (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-manilva",
+        "start_local": "10:46:08",
+        "end_local": "10:49:55",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Manilva",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:46:08",
-        "end_local": "10:49:55",
         "approx_seconds": 227,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-manilva",
+        "description": "10:46:08 to 10:49:55 local time on 2 August 2027 in Manilva (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -436,22 +436,22 @@
       },
       "properties": {
         "title": "Estepona · 3 min 37 s",
-        "description": "10:46:21 to 10:49:58 local time on 2 August 2027 in Estepona (Málaga). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 3. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 31.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-estepona",
+        "start_local": "10:46:21",
+        "end_local": "10:49:58",
+        "hotels_with_a_room": 3,
+        "hotels_checked_on": "2026-12-26",
         "town": "Estepona",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:46:21",
-        "end_local": "10:49:58",
         "approx_seconds": 217,
         "times_read_on": "2026-12-30",
         "checkin": "2027-08-01",
         "checkout": "2027-08-03",
         "adults": 2,
-        "hotels_with_a_room": 3,
-        "hotels_checked_on": "2026-12-26",
         "other_stays": 31,
-        "other_stays_checked_on": "2026-12-25"
+        "other_stays_checked_on": "2026-12-25",
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-estepona",
+        "description": "10:46:21 to 10:49:58 local time on 2 August 2027 in Estepona (Málaga). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 3. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 31."
       }
     },
     {
@@ -466,22 +466,22 @@
       },
       "properties": {
         "title": "Jimena de la Frontera · 3 min 32 s",
-        "description": "10:46:02 to 10:49:34 local time on 2 August 2027 in Jimena de la Frontera (Cádiz). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-jimena-de-la-frontera",
+        "start_local": "10:46:02",
+        "end_local": "10:49:34",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Jimena de la Frontera",
         "province_or_city": "Cádiz",
         "date": "2027-08-02",
-        "start_local": "10:46:02",
-        "end_local": "10:49:34",
         "approx_seconds": 212,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-jimena-de-la-frontera",
+        "description": "10:46:02 to 10:49:34 local time on 2 August 2027 in Jimena de la Frontera (Cádiz). No accommodation check for this town."
       }
     },
     {
@@ -496,22 +496,22 @@
       },
       "properties": {
         "title": "Casares · 3 min 31 s",
-        "description": "10:46:15 to 10:49:46 local time on 2 August 2027 in Casares (Málaga). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 0. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 0.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-casares",
+        "start_local": "10:46:15",
+        "end_local": "10:49:46",
+        "hotels_with_a_room": 0,
+        "hotels_checked_on": "2026-12-26",
         "town": "Casares",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:46:15",
-        "end_local": "10:49:46",
         "approx_seconds": 211,
         "times_read_on": "2026-12-30",
         "checkin": "2027-08-01",
         "checkout": "2027-08-03",
         "adults": 2,
-        "hotels_with_a_room": 0,
-        "hotels_checked_on": "2026-12-26",
         "other_stays": 0,
-        "other_stays_checked_on": "2026-12-25"
+        "other_stays_checked_on": "2026-12-25",
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-casares",
+        "description": "10:46:15 to 10:49:46 local time on 2 August 2027 in Casares (Málaga). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 0. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 0."
       }
     },
     {
@@ -526,22 +526,22 @@
       },
       "properties": {
         "title": "Chiclana de la Frontera · 3 min 29 s",
-        "description": "10:45:16 to 10:48:45 local time on 2 August 2027 in Chiclana de la Frontera (Cádiz). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 2. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 33.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-chiclana",
+        "start_local": "10:45:16",
+        "end_local": "10:48:45",
+        "hotels_with_a_room": 2,
+        "hotels_checked_on": "2026-12-26",
         "town": "Chiclana de la Frontera",
         "province_or_city": "Cádiz",
         "date": "2027-08-02",
-        "start_local": "10:45:16",
-        "end_local": "10:48:45",
         "approx_seconds": 209,
         "times_read_on": "2026-12-30",
         "checkin": "2027-08-01",
         "checkout": "2027-08-03",
         "adults": 2,
-        "hotels_with_a_room": 2,
-        "hotels_checked_on": "2026-12-26",
         "other_stays": 33,
-        "other_stays_checked_on": "2026-12-25"
+        "other_stays_checked_on": "2026-12-25",
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-chiclana",
+        "description": "10:45:16 to 10:48:45 local time on 2 August 2027 in Chiclana de la Frontera (Cádiz). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 2. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 33."
       }
     },
     {
@@ -556,22 +556,22 @@
       },
       "properties": {
         "title": "Alcalá de los Gazules · 3 min 21 s",
-        "description": "10:45:50 to 10:49:11 local time on 2 August 2027 in Alcalá de los Gazules (Cádiz). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-alcala-de-los-gazules",
+        "start_local": "10:45:50",
+        "end_local": "10:49:11",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Alcalá de los Gazules",
         "province_or_city": "Cádiz",
         "date": "2027-08-02",
-        "start_local": "10:45:50",
-        "end_local": "10:49:11",
         "approx_seconds": 201,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-alcala-de-los-gazules",
+        "description": "10:45:50 to 10:49:11 local time on 2 August 2027 in Alcalá de los Gazules (Cádiz). No accommodation check for this town."
       }
     },
     {
@@ -586,22 +586,22 @@
       },
       "properties": {
         "title": "Medina Sidonia · 3 min 20 s",
-        "description": "10:45:36 to 10:48:56 local time on 2 August 2027 in Medina Sidonia (Cádiz). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-medina-sidonia",
+        "start_local": "10:45:36",
+        "end_local": "10:48:56",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Medina Sidonia",
         "province_or_city": "Cádiz",
         "date": "2027-08-02",
-        "start_local": "10:45:36",
-        "end_local": "10:48:56",
         "approx_seconds": 200,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-medina-sidonia",
+        "description": "10:45:36 to 10:48:56 local time on 2 August 2027 in Medina Sidonia (Cádiz). No accommodation check for this town."
       }
     },
     {
@@ -616,22 +616,22 @@
       },
       "properties": {
         "title": "Marbella · 3 min 17 s",
-        "description": "10:46:51 to 10:50:08 local time on 2 August 2027 in Marbella (Málaga). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 1. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 39.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-marbella",
+        "start_local": "10:46:51",
+        "end_local": "10:50:08",
+        "hotels_with_a_room": 1,
+        "hotels_checked_on": "2026-12-26",
         "town": "Marbella",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:46:51",
-        "end_local": "10:50:08",
         "approx_seconds": 197,
         "times_read_on": "2026-12-30",
         "checkin": "2027-08-01",
         "checkout": "2027-08-03",
         "adults": 2,
-        "hotels_with_a_room": 1,
-        "hotels_checked_on": "2026-12-26",
         "other_stays": 39,
-        "other_stays_checked_on": "2026-12-25"
+        "other_stays_checked_on": "2026-12-25",
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-marbella",
+        "description": "10:46:51 to 10:50:08 local time on 2 August 2027 in Marbella (Málaga). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 1. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 39."
       }
     },
     {
@@ -646,22 +646,22 @@
       },
       "properties": {
         "title": "San Fernando · 3 min 15 s",
-        "description": "10:45:20 to 10:48:35 local time on 2 August 2027 in San Fernando (Cádiz). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 0. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 3.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-san-fernando",
+        "start_local": "10:45:20",
+        "end_local": "10:48:35",
+        "hotels_with_a_room": 0,
+        "hotels_checked_on": "2026-12-26",
         "town": "San Fernando",
         "province_or_city": "Cádiz",
         "date": "2027-08-02",
-        "start_local": "10:45:20",
-        "end_local": "10:48:35",
         "approx_seconds": 195,
         "times_read_on": "2026-12-30",
         "checkin": "2027-08-01",
         "checkout": "2027-08-03",
         "adults": 2,
-        "hotels_with_a_room": 0,
-        "hotels_checked_on": "2026-12-26",
         "other_stays": 3,
-        "other_stays_checked_on": "2026-12-25"
+        "other_stays_checked_on": "2026-12-25",
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-san-fernando",
+        "description": "10:45:20 to 10:48:35 local time on 2 August 2027 in San Fernando (Cádiz). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 0. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 3."
       }
     },
     {
@@ -676,22 +676,22 @@
       },
       "properties": {
         "title": "Benahavís · 3 min 11 s",
-        "description": "10:46:43 to 10:49:54 local time on 2 August 2027 in Benahavís (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-benahavis",
+        "start_local": "10:46:43",
+        "end_local": "10:49:54",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Benahavís",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:46:43",
-        "end_local": "10:49:54",
         "approx_seconds": 191,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-benahavis",
+        "description": "10:46:43 to 10:49:54 local time on 2 August 2027 in Benahavís (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -706,22 +706,22 @@
       },
       "properties": {
         "title": "Fuengirola · 3 min 10 s",
-        "description": "10:47:14 to 10:50:24 local time on 2 August 2027 in Fuengirola (Málaga). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 2. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 17.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-fuengirola",
+        "start_local": "10:47:14",
+        "end_local": "10:50:24",
+        "hotels_with_a_room": 2,
+        "hotels_checked_on": "2026-12-26",
         "town": "Fuengirola",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:47:14",
-        "end_local": "10:50:24",
         "approx_seconds": 190,
         "times_read_on": "2026-12-30",
         "checkin": "2027-08-01",
         "checkout": "2027-08-03",
         "adults": 2,
-        "hotels_with_a_room": 2,
-        "hotels_checked_on": "2026-12-26",
         "other_stays": 17,
-        "other_stays_checked_on": "2026-12-25"
+        "other_stays_checked_on": "2026-12-25",
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-fuengirola",
+        "description": "10:47:14 to 10:50:24 local time on 2 August 2027 in Fuengirola (Málaga). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 2. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 17."
       }
     },
     {
@@ -736,22 +736,22 @@
       },
       "properties": {
         "title": "Gaucín · 3 min 10 s",
-        "description": "10:46:24 to 10:49:34 local time on 2 August 2027 in Gaucín (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-gaucin",
+        "start_local": "10:46:24",
+        "end_local": "10:49:34",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Gaucín",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:46:24",
-        "end_local": "10:49:34",
         "approx_seconds": 190,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-gaucin",
+        "description": "10:46:24 to 10:49:34 local time on 2 August 2027 in Gaucín (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -766,22 +766,22 @@
       },
       "properties": {
         "title": "Genalguacil · 3 min 1 s",
-        "description": "10:46:35 to 10:49:36 local time on 2 August 2027 in Genalguacil (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-genalguacil",
+        "start_local": "10:46:35",
+        "end_local": "10:49:36",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Genalguacil",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:46:35",
-        "end_local": "10:49:36",
         "approx_seconds": 181,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-genalguacil",
+        "description": "10:46:35 to 10:49:36 local time on 2 August 2027 in Genalguacil (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -796,22 +796,22 @@
       },
       "properties": {
         "title": "Paterna de Rivera · 3 min",
-        "description": "10:45:52 to 10:48:52 local time on 2 August 2027 in Paterna de Rivera (Cádiz). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-paterna-de-rivera",
+        "start_local": "10:45:52",
+        "end_local": "10:48:52",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Paterna de Rivera",
         "province_or_city": "Cádiz",
         "date": "2027-08-02",
-        "start_local": "10:45:52",
-        "end_local": "10:48:52",
         "approx_seconds": 180,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-paterna-de-rivera",
+        "description": "10:45:52 to 10:48:52 local time on 2 August 2027 in Paterna de Rivera (Cádiz). No accommodation check for this town."
       }
     },
     {
@@ -826,22 +826,22 @@
       },
       "properties": {
         "title": "Ojén · 2 min 59 s",
-        "description": "10:47:03 to 10:50:02 local time on 2 August 2027 in Ojén (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-ojen",
+        "start_local": "10:47:03",
+        "end_local": "10:50:02",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Ojén",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:47:03",
-        "end_local": "10:50:02",
         "approx_seconds": 179,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-ojen",
+        "description": "10:47:03 to 10:50:02 local time on 2 August 2027 in Ojén (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -856,22 +856,22 @@
       },
       "properties": {
         "title": "Benarrabá · 2 min 58 s",
-        "description": "10:46:34 to 10:49:32 local time on 2 August 2027 in Benarrabá (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-benarraba",
+        "start_local": "10:46:34",
+        "end_local": "10:49:32",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Benarrabá",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:46:34",
-        "end_local": "10:49:32",
         "approx_seconds": 178,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-benarraba",
+        "description": "10:46:34 to 10:49:32 local time on 2 August 2027 in Benarrabá (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -886,22 +886,22 @@
       },
       "properties": {
         "title": "Cádiz · 2 min 55 s",
-        "description": "10:45:26 to 10:48:21 local time on 2 August 2027 in Cádiz (Cádiz). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 6. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 42.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-cadiz",
+        "start_local": "10:45:26",
+        "end_local": "10:48:21",
+        "hotels_with_a_room": 6,
+        "hotels_checked_on": "2026-12-26",
         "town": "Cádiz",
         "province_or_city": "Cádiz",
         "date": "2027-08-02",
-        "start_local": "10:45:26",
-        "end_local": "10:48:21",
         "approx_seconds": 175,
         "times_read_on": "2026-12-30",
         "checkin": "2027-08-01",
         "checkout": "2027-08-03",
         "adults": 2,
-        "hotels_with_a_room": 6,
-        "hotels_checked_on": "2026-12-26",
         "other_stays": 42,
-        "other_stays_checked_on": "2026-12-25"
+        "other_stays_checked_on": "2026-12-25",
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-cadiz",
+        "description": "10:45:26 to 10:48:21 local time on 2 August 2027 in Cádiz (Cádiz). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 6. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 42."
       }
     },
     {
@@ -916,22 +916,22 @@
       },
       "properties": {
         "title": "Jubrique · 2 min 54 s",
-        "description": "10:46:40 to 10:49:34 local time on 2 August 2027 in Jubrique (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-jubrique",
+        "start_local": "10:46:40",
+        "end_local": "10:49:34",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Jubrique",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:46:40",
-        "end_local": "10:49:34",
         "approx_seconds": 174,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-jubrique",
+        "description": "10:46:40 to 10:49:34 local time on 2 August 2027 in Jubrique (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -946,22 +946,22 @@
       },
       "properties": {
         "title": "Puerto Real · 2 min 54 s",
-        "description": "10:45:33 to 10:48:27 local time on 2 August 2027 in Puerto Real (Cádiz). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-puerto-real",
+        "start_local": "10:45:33",
+        "end_local": "10:48:27",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Puerto Real",
         "province_or_city": "Cádiz",
         "date": "2027-08-02",
-        "start_local": "10:45:33",
-        "end_local": "10:48:27",
         "approx_seconds": 174,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-puerto-real",
+        "description": "10:45:33 to 10:48:27 local time on 2 August 2027 in Puerto Real (Cádiz). No accommodation check for this town."
       }
     },
     {
@@ -976,22 +976,22 @@
       },
       "properties": {
         "title": "Benalmádena · 2 min 51 s",
-        "description": "10:47:28 to 10:50:19 local time on 2 August 2027 in Benalmádena (Málaga). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 2. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 38.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-benalmadena",
+        "start_local": "10:47:28",
+        "end_local": "10:50:19",
+        "hotels_with_a_room": 2,
+        "hotels_checked_on": "2026-12-26",
         "town": "Benalmádena",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:47:28",
-        "end_local": "10:50:19",
         "approx_seconds": 171,
         "times_read_on": "2026-12-30",
         "checkin": "2027-08-01",
         "checkout": "2027-08-03",
         "adults": 2,
-        "hotels_with_a_room": 2,
-        "hotels_checked_on": "2026-12-26",
         "other_stays": 38,
-        "other_stays_checked_on": "2026-12-25"
+        "other_stays_checked_on": "2026-12-25",
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-benalmadena",
+        "description": "10:47:28 to 10:50:19 local time on 2 August 2027 in Benalmádena (Málaga). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 2. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 38."
       }
     },
     {
@@ -1006,22 +1006,22 @@
       },
       "properties": {
         "title": "Istán · 2 min 51 s",
-        "description": "10:47:01 to 10:49:52 local time on 2 August 2027 in Istán (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-istan",
+        "start_local": "10:47:01",
+        "end_local": "10:49:52",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Istán",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:47:01",
-        "end_local": "10:49:52",
         "approx_seconds": 171,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-istan",
+        "description": "10:47:01 to 10:49:52 local time on 2 August 2027 in Istán (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -1036,22 +1036,22 @@
       },
       "properties": {
         "title": "Algatocín · 2 min 50 s",
-        "description": "10:46:38 to 10:49:28 local time on 2 August 2027 in Algatocín (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-algatocin",
+        "start_local": "10:46:38",
+        "end_local": "10:49:28",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Algatocín",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:46:38",
-        "end_local": "10:49:28",
         "approx_seconds": 170,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-algatocin",
+        "description": "10:46:38 to 10:49:28 local time on 2 August 2027 in Algatocín (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -1066,22 +1066,22 @@
       },
       "properties": {
         "title": "Mijas · 2 min 50 s",
-        "description": "10:47:23 to 10:50:13 local time on 2 August 2027 in Mijas (Málaga). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 2. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 3.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-mijas",
+        "start_local": "10:47:23",
+        "end_local": "10:50:13",
+        "hotels_with_a_room": 2,
+        "hotels_checked_on": "2026-12-26",
         "town": "Mijas",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:47:23",
-        "end_local": "10:50:13",
         "approx_seconds": 170,
         "times_read_on": "2026-12-30",
         "checkin": "2027-08-01",
         "checkout": "2027-08-03",
         "adults": 2,
-        "hotels_with_a_room": 2,
-        "hotels_checked_on": "2026-12-26",
         "other_stays": 3,
-        "other_stays_checked_on": "2026-12-25"
+        "other_stays_checked_on": "2026-12-25",
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-mijas",
+        "description": "10:47:23 to 10:50:13 local time on 2 August 2027 in Mijas (Málaga). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 2. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 3."
       }
     },
     {
@@ -1096,22 +1096,22 @@
       },
       "properties": {
         "title": "Benalauría · 2 min 43 s",
-        "description": "10:46:43 to 10:49:26 local time on 2 August 2027 in Benalauría (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-benalauria",
+        "start_local": "10:46:43",
+        "end_local": "10:49:26",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Benalauría",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:46:43",
-        "end_local": "10:49:26",
         "approx_seconds": 163,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-benalauria",
+        "description": "10:46:43 to 10:49:26 local time on 2 August 2027 in Benalauría (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -1126,22 +1126,22 @@
       },
       "properties": {
         "title": "Torremolinos · 2 min 41 s",
-        "description": "10:47:39 to 10:50:20 local time on 2 August 2027 in Torremolinos (Málaga). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 2. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 51.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-torremolinos",
+        "start_local": "10:47:39",
+        "end_local": "10:50:20",
+        "hotels_with_a_room": 2,
+        "hotels_checked_on": "2026-12-26",
         "town": "Torremolinos",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:47:39",
-        "end_local": "10:50:20",
         "approx_seconds": 161,
         "times_read_on": "2026-12-30",
         "checkin": "2027-08-01",
         "checkout": "2027-08-03",
         "adults": 2,
-        "hotels_with_a_room": 2,
-        "hotels_checked_on": "2026-12-26",
         "other_stays": 51,
-        "other_stays_checked_on": "2026-12-25"
+        "other_stays_checked_on": "2026-12-25",
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-torremolinos",
+        "description": "10:47:39 to 10:50:20 local time on 2 August 2027 in Torremolinos (Málaga). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 2. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 51."
       }
     },
     {
@@ -1156,22 +1156,22 @@
       },
       "properties": {
         "title": "Benadalid · 2 min 37 s",
-        "description": "10:46:46 to 10:49:23 local time on 2 August 2027 in Benadalid (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-benadalid",
+        "start_local": "10:46:46",
+        "end_local": "10:49:23",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Benadalid",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:46:46",
-        "end_local": "10:49:23",
         "approx_seconds": 157,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-benadalid",
+        "description": "10:46:46 to 10:49:23 local time on 2 August 2027 in Benadalid (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -1186,22 +1186,22 @@
       },
       "properties": {
         "title": "Pujerra · 2 min 35 s",
-        "description": "10:46:55 to 10:49:30 local time on 2 August 2027 in Pujerra (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-pujerra",
+        "start_local": "10:46:55",
+        "end_local": "10:49:30",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Pujerra",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:46:55",
-        "end_local": "10:49:30",
         "approx_seconds": 155,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-pujerra",
+        "description": "10:46:55 to 10:49:30 local time on 2 August 2027 in Pujerra (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -1216,22 +1216,22 @@
       },
       "properties": {
         "title": "Faraján · 2 min 34 s",
-        "description": "10:46:53 to 10:49:27 local time on 2 August 2027 in Faraján (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-farajan",
+        "start_local": "10:46:53",
+        "end_local": "10:49:27",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Faraján",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:46:53",
-        "end_local": "10:49:27",
         "approx_seconds": 154,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-farajan",
+        "description": "10:46:53 to 10:49:27 local time on 2 August 2027 in Faraján (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -1246,22 +1246,22 @@
       },
       "properties": {
         "title": "Monda · 2 min 33 s",
-        "description": "10:47:19 to 10:49:52 local time on 2 August 2027 in Monda (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-monda",
+        "start_local": "10:47:19",
+        "end_local": "10:49:52",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Monda",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:47:19",
-        "end_local": "10:49:52",
         "approx_seconds": 153,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-monda",
+        "description": "10:47:19 to 10:49:52 local time on 2 August 2027 in Monda (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -1276,22 +1276,22 @@
       },
       "properties": {
         "title": "Cortes de la Frontera · 2 min 31 s",
-        "description": "10:46:44 to 10:49:15 local time on 2 August 2027 in Cortes de la Frontera (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-cortes-de-la-frontera",
+        "start_local": "10:46:44",
+        "end_local": "10:49:15",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Cortes de la Frontera",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:46:44",
-        "end_local": "10:49:15",
         "approx_seconds": 151,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-cortes-de-la-frontera",
+        "description": "10:46:44 to 10:49:15 local time on 2 August 2027 in Cortes de la Frontera (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -1306,22 +1306,22 @@
       },
       "properties": {
         "title": "Júzcar · 2 min 30 s",
-        "description": "10:46:56 to 10:49:26 local time on 2 August 2027 in Júzcar (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-juzcar",
+        "start_local": "10:46:56",
+        "end_local": "10:49:26",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Júzcar",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:46:56",
-        "end_local": "10:49:26",
         "approx_seconds": 150,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-juzcar",
+        "description": "10:46:56 to 10:49:26 local time on 2 August 2027 in Júzcar (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -1336,22 +1336,22 @@
       },
       "properties": {
         "title": "San José del Valle · 2 min 30 s",
-        "description": "10:46:13 to 10:48:43 local time on 2 August 2027 in San José del Valle (Cádiz). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-san-jose-del-valle",
+        "start_local": "10:46:13",
+        "end_local": "10:48:43",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "San José del Valle",
         "province_or_city": "Cádiz",
         "date": "2027-08-02",
-        "start_local": "10:46:13",
-        "end_local": "10:48:43",
         "approx_seconds": 150,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-san-jose-del-valle",
+        "description": "10:46:13 to 10:48:43 local time on 2 August 2027 in San José del Valle (Cádiz). No accommodation check for this town."
       }
     },
     {
@@ -1366,22 +1366,22 @@
       },
       "properties": {
         "title": "Alhaurín el Grande · 2 min 28 s",
-        "description": "10:47:32 to 10:50:00 local time on 2 August 2027 in Alhaurín el Grande (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-alhaurin-el-grande",
+        "start_local": "10:47:32",
+        "end_local": "10:50:00",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Alhaurín el Grande",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:47:32",
-        "end_local": "10:50:00",
         "approx_seconds": 148,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-alhaurin-el-grande",
+        "description": "10:47:32 to 10:50:00 local time on 2 August 2027 in Alhaurín el Grande (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -1396,22 +1396,22 @@
       },
       "properties": {
         "title": "Igualeja · 2 min 28 s",
-        "description": "10:47:01 to 10:49:29 local time on 2 August 2027 in Igualeja (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-igualeja",
+        "start_local": "10:47:01",
+        "end_local": "10:49:29",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Igualeja",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:47:01",
-        "end_local": "10:49:29",
         "approx_seconds": 148,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-igualeja",
+        "description": "10:47:01 to 10:49:29 local time on 2 August 2027 in Igualeja (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -1426,22 +1426,22 @@
       },
       "properties": {
         "title": "Alpandeire · 2 min 26 s",
-        "description": "10:46:56 to 10:49:22 local time on 2 August 2027 in Alpandeire (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-alpandeire",
+        "start_local": "10:46:56",
+        "end_local": "10:49:22",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Alpandeire",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:46:56",
-        "end_local": "10:49:22",
         "approx_seconds": 146,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-alpandeire",
+        "description": "10:46:56 to 10:49:22 local time on 2 August 2027 in Alpandeire (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -1456,22 +1456,22 @@
       },
       "properties": {
         "title": "El Puerto de Santa María · 2 min 24 s",
-        "description": "10:45:47 to 10:48:11 local time on 2 August 2027 in El Puerto de Santa María (Cádiz). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 6. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 54.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-el-puerto",
+        "start_local": "10:45:47",
+        "end_local": "10:48:11",
+        "hotels_with_a_room": 6,
+        "hotels_checked_on": "2026-12-26",
         "town": "El Puerto de Santa María",
         "province_or_city": "Cádiz",
         "date": "2027-08-02",
-        "start_local": "10:45:47",
-        "end_local": "10:48:11",
         "approx_seconds": 144,
         "times_read_on": "2026-12-30",
         "checkin": "2027-08-01",
         "checkout": "2027-08-03",
         "adults": 2,
-        "hotels_with_a_room": 6,
-        "hotels_checked_on": "2026-12-26",
         "other_stays": 54,
-        "other_stays_checked_on": "2026-12-25"
+        "other_stays_checked_on": "2026-12-25",
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-el-puerto",
+        "description": "10:45:47 to 10:48:11 local time on 2 August 2027 in El Puerto de Santa María (Cádiz). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 6. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 54."
       }
     },
     {
@@ -1486,22 +1486,22 @@
       },
       "properties": {
         "title": "Alhaurín de la Torre · 2 min 21 s",
-        "description": "10:47:45 to 10:50:06 local time on 2 August 2027 in Alhaurín de la Torre (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-alhaurin-de-la-torre",
+        "start_local": "10:47:45",
+        "end_local": "10:50:06",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Alhaurín de la Torre",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:47:45",
-        "end_local": "10:50:06",
         "approx_seconds": 141,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-alhaurin-de-la-torre",
+        "description": "10:47:45 to 10:50:06 local time on 2 August 2027 in Alhaurín de la Torre (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -1516,22 +1516,22 @@
       },
       "properties": {
         "title": "Atajate · 2 min 21 s",
-        "description": "10:46:56 to 10:49:17 local time on 2 August 2027 in Atajate (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-atajate",
+        "start_local": "10:46:56",
+        "end_local": "10:49:17",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Atajate",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:46:56",
-        "end_local": "10:49:17",
         "approx_seconds": 141,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-atajate",
+        "description": "10:46:56 to 10:49:17 local time on 2 August 2027 in Atajate (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -1546,22 +1546,22 @@
       },
       "properties": {
         "title": "Cartajima · 2 min 20 s",
-        "description": "10:47:03 to 10:49:23 local time on 2 August 2027 in Cartajima (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-cartajima",
+        "start_local": "10:47:03",
+        "end_local": "10:49:23",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Cartajima",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:47:03",
-        "end_local": "10:49:23",
         "approx_seconds": 140,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-cartajima",
+        "description": "10:47:03 to 10:49:23 local time on 2 August 2027 in Cartajima (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -1576,22 +1576,22 @@
       },
       "properties": {
         "title": "Guaro · 2 min 20 s",
-        "description": "10:47:26 to 10:49:46 local time on 2 August 2027 in Guaro (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-guaro",
+        "start_local": "10:47:26",
+        "end_local": "10:49:46",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Guaro",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:47:26",
-        "end_local": "10:49:46",
         "approx_seconds": 140,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-guaro",
+        "description": "10:47:26 to 10:49:46 local time on 2 August 2027 in Guaro (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -1606,22 +1606,22 @@
       },
       "properties": {
         "title": "Coín · 2 min 19 s",
-        "description": "10:47:32 to 10:49:51 local time on 2 August 2027 in Coín (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-coin",
+        "start_local": "10:47:32",
+        "end_local": "10:49:51",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Coín",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:47:32",
-        "end_local": "10:49:51",
         "approx_seconds": 139,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-coin",
+        "description": "10:47:32 to 10:49:51 local time on 2 August 2027 in Coín (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -1636,22 +1636,22 @@
       },
       "properties": {
         "title": "Jimera de Líbar · 2 min 16 s",
-        "description": "10:46:57 to 10:49:13 local time on 2 August 2027 in Jimera de Líbar (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-jimera-de-libar",
+        "start_local": "10:46:57",
+        "end_local": "10:49:13",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Jimera de Líbar",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:46:57",
-        "end_local": "10:49:13",
         "approx_seconds": 136,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-jimera-de-libar",
+        "description": "10:46:57 to 10:49:13 local time on 2 August 2027 in Jimera de Líbar (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -1666,22 +1666,22 @@
       },
       "properties": {
         "title": "Parauta · 2 min 15 s",
-        "description": "10:47:07 to 10:49:22 local time on 2 August 2027 in Parauta (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-parauta",
+        "start_local": "10:47:07",
+        "end_local": "10:49:22",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Parauta",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:47:07",
-        "end_local": "10:49:22",
         "approx_seconds": 135,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-parauta",
+        "description": "10:47:07 to 10:49:22 local time on 2 August 2027 in Parauta (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -1696,22 +1696,22 @@
       },
       "properties": {
         "title": "Rota · 2 min 11 s",
-        "description": "10:45:45 to 10:47:56 local time on 2 August 2027 in Rota (Cádiz). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 0. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 4.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-rota",
+        "start_local": "10:45:45",
+        "end_local": "10:47:56",
+        "hotels_with_a_room": 0,
+        "hotels_checked_on": "2026-12-26",
         "town": "Rota",
         "province_or_city": "Cádiz",
         "date": "2027-08-02",
-        "start_local": "10:45:45",
-        "end_local": "10:47:56",
         "approx_seconds": 131,
         "times_read_on": "2026-12-30",
         "checkin": "2027-08-01",
         "checkout": "2027-08-03",
         "adults": 2,
-        "hotels_with_a_room": 0,
-        "hotels_checked_on": "2026-12-26",
         "other_stays": 4,
-        "other_stays_checked_on": "2026-12-25"
+        "other_stays_checked_on": "2026-12-25",
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-rota",
+        "description": "10:45:45 to 10:47:56 local time on 2 August 2027 in Rota (Cádiz). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 0. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 4."
       }
     },
     {
@@ -1726,22 +1726,22 @@
       },
       "properties": {
         "title": "Torrenueva Costa · 2 min 10 s",
-        "description": "10:49:09 to 10:51:19 local time on 2 August 2027 in Torrenueva Costa (Granada). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-torrenueva-costa",
+        "start_local": "10:49:09",
+        "end_local": "10:51:19",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Torrenueva Costa",
         "province_or_city": "Granada",
         "date": "2027-08-02",
-        "start_local": "10:49:09",
-        "end_local": "10:51:19",
         "approx_seconds": 130,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-torrenueva-costa",
+        "description": "10:49:09 to 10:51:19 local time on 2 August 2027 in Torrenueva Costa (Granada). No accommodation check for this town."
       }
     },
     {
@@ -1756,22 +1756,22 @@
       },
       "properties": {
         "title": "Algar · 2 min 6 s",
-        "description": "10:46:36 to 10:48:42 local time on 2 August 2027 in Algar (Cádiz). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-algar",
+        "start_local": "10:46:36",
+        "end_local": "10:48:42",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Algar",
         "province_or_city": "Cádiz",
         "date": "2027-08-02",
-        "start_local": "10:46:36",
-        "end_local": "10:48:42",
         "approx_seconds": 126,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-algar",
+        "description": "10:46:36 to 10:48:42 local time on 2 August 2027 in Algar (Cádiz). No accommodation check for this town."
       }
     },
     {
@@ -1786,22 +1786,22 @@
       },
       "properties": {
         "title": "Tolox · 2 min 1 s",
-        "description": "10:47:31 to 10:49:32 local time on 2 August 2027 in Tolox (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-tolox",
+        "start_local": "10:47:31",
+        "end_local": "10:49:32",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Tolox",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:47:31",
-        "end_local": "10:49:32",
         "approx_seconds": 121,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-tolox",
+        "description": "10:47:31 to 10:49:32 local time on 2 August 2027 in Tolox (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -1816,22 +1816,22 @@
       },
       "properties": {
         "title": "Ubrique · 1 min 58 s",
-        "description": "10:46:55 to 10:48:53 local time on 2 August 2027 in Ubrique (Cádiz). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-ubrique",
+        "start_local": "10:46:55",
+        "end_local": "10:48:53",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Ubrique",
         "province_or_city": "Cádiz",
         "date": "2027-08-02",
-        "start_local": "10:46:55",
-        "end_local": "10:48:53",
         "approx_seconds": 118,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-ubrique",
+        "description": "10:46:55 to 10:48:53 local time on 2 August 2027 in Ubrique (Cádiz). No accommodation check for this town."
       }
     },
     {
@@ -1846,22 +1846,22 @@
       },
       "properties": {
         "title": "Rincón de la Victoria · 1 min 54 s",
-        "description": "10:48:19 to 10:50:13 local time on 2 August 2027 in Rincón de la Victoria (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-rincon-de-la-victoria",
+        "start_local": "10:48:19",
+        "end_local": "10:50:13",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Rincón de la Victoria",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:48:19",
-        "end_local": "10:50:13",
         "approx_seconds": 114,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-rincon-de-la-victoria",
+        "description": "10:48:19 to 10:50:13 local time on 2 August 2027 in Rincón de la Victoria (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -1876,22 +1876,22 @@
       },
       "properties": {
         "title": "Cártama · 1 min 53 s",
-        "description": "10:47:55 to 10:49:48 local time on 2 August 2027 in Cártama (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-cartama",
+        "start_local": "10:47:55",
+        "end_local": "10:49:48",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Cártama",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:47:55",
-        "end_local": "10:49:48",
         "approx_seconds": 113,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-cartama",
+        "description": "10:47:55 to 10:49:48 local time on 2 August 2027 in Cártama (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -1906,22 +1906,22 @@
       },
       "properties": {
         "title": "Almuñécar · 1 min 49 s",
-        "description": "10:49:05 to 10:50:54 local time on 2 August 2027 in Almuñécar (Granada). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-almunecar",
+        "start_local": "10:49:05",
+        "end_local": "10:50:54",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Almuñécar",
         "province_or_city": "Granada",
         "date": "2027-08-02",
-        "start_local": "10:49:05",
-        "end_local": "10:50:54",
         "approx_seconds": 109,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-almunecar",
+        "description": "10:49:05 to 10:50:54 local time on 2 August 2027 in Almuñécar (Granada). No accommodation check for this town."
       }
     },
     {
@@ -1936,22 +1936,22 @@
       },
       "properties": {
         "title": "Málaga · 1 min 49 s",
-        "description": "10:48:12 to 10:50:01 local time on 2 August 2027 in Málaga (Málaga). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 29. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 414.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-malaga",
+        "start_local": "10:48:12",
+        "end_local": "10:50:01",
+        "hotels_with_a_room": 29,
+        "hotels_checked_on": "2026-12-26",
         "town": "Málaga",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:48:12",
-        "end_local": "10:50:01",
         "approx_seconds": 109,
         "times_read_on": "2026-12-30",
         "checkin": "2027-08-01",
         "checkout": "2027-08-03",
         "adults": 2,
-        "hotels_with_a_room": 29,
-        "hotels_checked_on": "2026-12-26",
         "other_stays": 414,
-        "other_stays_checked_on": "2026-12-25"
+        "other_stays_checked_on": "2026-12-25",
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-malaga",
+        "description": "10:48:12 to 10:50:01 local time on 2 August 2027 in Málaga (Málaga). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 29. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 414."
       }
     },
     {
@@ -1966,22 +1966,22 @@
       },
       "properties": {
         "title": "Villaluenga del Rosario · 1 min 46 s",
-        "description": "10:47:05 to 10:48:51 local time on 2 August 2027 in Villaluenga del Rosario (Cádiz). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-villaluenga-del-rosario",
+        "start_local": "10:47:05",
+        "end_local": "10:48:51",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Villaluenga del Rosario",
         "province_or_city": "Cádiz",
         "date": "2027-08-02",
-        "start_local": "10:47:05",
-        "end_local": "10:48:51",
         "approx_seconds": 106,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-villaluenga-del-rosario",
+        "description": "10:47:05 to 10:48:51 local time on 2 August 2027 in Villaluenga del Rosario (Cádiz). No accommodation check for this town."
       }
     },
     {
@@ -1996,22 +1996,22 @@
       },
       "properties": {
         "title": "Balanegra · 1 min 45 s",
-        "description": "10:50:05 to 10:51:50 local time on 2 August 2027 in Balanegra (Almería). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-balanegra",
+        "start_local": "10:50:05",
+        "end_local": "10:51:50",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Balanegra",
         "province_or_city": "Almería",
         "date": "2027-08-02",
-        "start_local": "10:50:05",
-        "end_local": "10:51:50",
         "approx_seconds": 105,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-balanegra",
+        "description": "10:50:05 to 10:51:50 local time on 2 August 2027 in Balanegra (Almería). No accommodation check for this town."
       }
     },
     {
@@ -2026,22 +2026,22 @@
       },
       "properties": {
         "title": "Gualchos · 1 min 44 s",
-        "description": "10:49:29 to 10:51:13 local time on 2 August 2027 in Gualchos (Granada). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-gualchos",
+        "start_local": "10:49:29",
+        "end_local": "10:51:13",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Gualchos",
         "province_or_city": "Granada",
         "date": "2027-08-02",
-        "start_local": "10:49:29",
-        "end_local": "10:51:13",
         "approx_seconds": 104,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-gualchos",
+        "description": "10:49:29 to 10:51:13 local time on 2 August 2027 in Gualchos (Granada). No accommodation check for this town."
       }
     },
     {
@@ -2056,22 +2056,22 @@
       },
       "properties": {
         "title": "Adra · 1 min 43 s",
-        "description": "10:49:57 to 10:51:40 local time on 2 August 2027 in Adra (Almería). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-adra",
+        "start_local": "10:49:57",
+        "end_local": "10:51:40",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Adra",
         "province_or_city": "Almería",
         "date": "2027-08-02",
-        "start_local": "10:49:57",
-        "end_local": "10:51:40",
         "approx_seconds": 103,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-adra",
+        "description": "10:49:57 to 10:51:40 local time on 2 August 2027 in Adra (Almería). No accommodation check for this town."
       }
     },
     {
@@ -2086,22 +2086,22 @@
       },
       "properties": {
         "title": "Benaocaz · 1 min 43 s",
-        "description": "10:47:04 to 10:48:47 local time on 2 August 2027 in Benaocaz (Cádiz). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-benaocaz",
+        "start_local": "10:47:04",
+        "end_local": "10:48:47",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Benaocaz",
         "province_or_city": "Cádiz",
         "date": "2027-08-02",
-        "start_local": "10:47:04",
-        "end_local": "10:48:47",
         "approx_seconds": 103,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-benaocaz",
+        "description": "10:47:04 to 10:48:47 local time on 2 August 2027 in Benaocaz (Cádiz). No accommodation check for this town."
       }
     },
     {
@@ -2116,22 +2116,22 @@
       },
       "properties": {
         "title": "Motril · 1 min 42 s",
-        "description": "10:49:21 to 10:51:03 local time on 2 August 2027 in Motril (Granada). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-motril",
+        "start_local": "10:49:21",
+        "end_local": "10:51:03",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Motril",
         "province_or_city": "Granada",
         "date": "2027-08-02",
-        "start_local": "10:49:21",
-        "end_local": "10:51:03",
         "approx_seconds": 102,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-motril",
+        "description": "10:49:21 to 10:51:03 local time on 2 August 2027 in Motril (Granada). No accommodation check for this town."
       }
     },
     {
@@ -2146,22 +2146,22 @@
       },
       "properties": {
         "title": "Salobreña · 1 min 42 s",
-        "description": "10:49:16 to 10:50:58 local time on 2 August 2027 in Salobreña (Granada). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-salobrena",
+        "start_local": "10:49:16",
+        "end_local": "10:50:58",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Salobreña",
         "province_or_city": "Granada",
         "date": "2027-08-02",
-        "start_local": "10:49:16",
-        "end_local": "10:50:58",
         "approx_seconds": 102,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-salobrena",
+        "description": "10:49:16 to 10:50:58 local time on 2 August 2027 in Salobreña (Granada). No accommodation check for this town."
       }
     },
     {
@@ -2176,22 +2176,22 @@
       },
       "properties": {
         "title": "La Mojonera · 1 min 39 s",
-        "description": "10:50:25 to 10:52:04 local time on 2 August 2027 in La Mojonera (Almería). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-la-mojonera",
+        "start_local": "10:50:25",
+        "end_local": "10:52:04",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "La Mojonera",
         "province_or_city": "Almería",
         "date": "2027-08-02",
-        "start_local": "10:50:25",
-        "end_local": "10:52:04",
         "approx_seconds": 99,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-la-mojonera",
+        "description": "10:50:25 to 10:52:04 local time on 2 August 2027 in La Mojonera (Almería). No accommodation check for this town."
       }
     },
     {
@@ -2206,22 +2206,22 @@
       },
       "properties": {
         "title": "Nerja · 1 min 38 s",
-        "description": "10:48:57 to 10:50:35 local time on 2 August 2027 in Nerja (Málaga). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 1. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 31.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-nerja",
+        "start_local": "10:48:57",
+        "end_local": "10:50:35",
+        "hotels_with_a_room": 1,
+        "hotels_checked_on": "2026-12-26",
         "town": "Nerja",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:48:57",
-        "end_local": "10:50:35",
         "approx_seconds": 98,
         "times_read_on": "2026-12-30",
         "checkin": "2027-08-01",
         "checkout": "2027-08-03",
         "adults": 2,
-        "hotels_with_a_room": 1,
-        "hotels_checked_on": "2026-12-26",
         "other_stays": 31,
-        "other_stays_checked_on": "2026-12-25"
+        "other_stays_checked_on": "2026-12-25",
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-nerja",
+        "description": "10:48:57 to 10:50:35 local time on 2 August 2027 in Nerja (Málaga). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 1. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 31."
       }
     },
     {
@@ -2236,22 +2236,22 @@
       },
       "properties": {
         "title": "Alozaina · 1 min 35 s",
-        "description": "10:47:48 to 10:49:23 local time on 2 August 2027 in Alozaina (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-alozaina",
+        "start_local": "10:47:48",
+        "end_local": "10:49:23",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Alozaina",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:47:48",
-        "end_local": "10:49:23",
         "approx_seconds": 95,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-alozaina",
+        "description": "10:47:48 to 10:49:23 local time on 2 August 2027 in Alozaina (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -2266,22 +2266,22 @@
       },
       "properties": {
         "title": "Benaoján · 1 min 33 s",
-        "description": "10:47:21 to 10:48:54 local time on 2 August 2027 in Benaoján (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-benaojan",
+        "start_local": "10:47:21",
+        "end_local": "10:48:54",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Benaoján",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:47:21",
-        "end_local": "10:48:54",
         "approx_seconds": 93,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-benaojan",
+        "description": "10:47:21 to 10:48:54 local time on 2 August 2027 in Benaoján (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -2296,22 +2296,22 @@
       },
       "properties": {
         "title": "Roquetas de Mar · 1 min 31 s",
-        "description": "10:50:34 to 10:52:05 local time on 2 August 2027 in Roquetas de Mar (Almería). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-roquetas-de-mar",
+        "start_local": "10:50:34",
+        "end_local": "10:52:05",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Roquetas de Mar",
         "province_or_city": "Almería",
         "date": "2027-08-02",
-        "start_local": "10:50:34",
-        "end_local": "10:52:05",
         "approx_seconds": 91,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-roquetas-de-mar",
+        "description": "10:50:34 to 10:52:05 local time on 2 August 2027 in Roquetas de Mar (Almería). No accommodation check for this town."
       }
     },
     {
@@ -2326,22 +2326,22 @@
       },
       "properties": {
         "title": "Yunquera · 1 min 30 s",
-        "description": "10:47:46 to 10:49:16 local time on 2 August 2027 in Yunquera (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-yunquera",
+        "start_local": "10:47:46",
+        "end_local": "10:49:16",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Yunquera",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:47:46",
-        "end_local": "10:49:16",
         "approx_seconds": 90,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-yunquera",
+        "description": "10:47:46 to 10:49:16 local time on 2 August 2027 in Yunquera (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -2356,22 +2356,22 @@
       },
       "properties": {
         "title": "Torrox · 1 min 26 s",
-        "description": "10:48:58 to 10:50:24 local time on 2 August 2027 in Torrox (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-torrox",
+        "start_local": "10:48:58",
+        "end_local": "10:50:24",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Torrox",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:48:58",
-        "end_local": "10:50:24",
         "approx_seconds": 86,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-torrox",
+        "description": "10:48:58 to 10:50:24 local time on 2 August 2027 in Torrox (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -2386,22 +2386,22 @@
       },
       "properties": {
         "title": "Jerez de la Frontera · 1 min 22 s",
-        "description": "10:46:27 to 10:47:49 local time on 2 August 2027 in Jerez de la Frontera (Cádiz). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 8. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 32.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-jerez",
+        "start_local": "10:46:27",
+        "end_local": "10:47:49",
+        "hotels_with_a_room": 8,
+        "hotels_checked_on": "2026-12-26",
         "town": "Jerez de la Frontera",
         "province_or_city": "Cádiz",
         "date": "2027-08-02",
-        "start_local": "10:46:27",
-        "end_local": "10:47:49",
         "approx_seconds": 82,
         "times_read_on": "2026-12-30",
         "checkin": "2027-08-01",
         "checkout": "2027-08-03",
         "adults": 2,
-        "hotels_with_a_room": 8,
-        "hotels_checked_on": "2026-12-26",
         "other_stays": 32,
-        "other_stays_checked_on": "2026-12-25"
+        "other_stays_checked_on": "2026-12-25",
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-jerez",
+        "description": "10:46:27 to 10:47:49 local time on 2 August 2027 in Jerez de la Frontera (Cádiz). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 8. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 32."
       }
     },
     {
@@ -2416,22 +2416,22 @@
       },
       "properties": {
         "title": "El Ejido · 1 min 20 s",
-        "description": "10:50:25 to 10:51:45 local time on 2 August 2027 in El Ejido (Almería). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-el-ejido",
+        "start_local": "10:50:25",
+        "end_local": "10:51:45",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "El Ejido",
         "province_or_city": "Almería",
         "date": "2027-08-02",
-        "start_local": "10:50:25",
-        "end_local": "10:51:45",
         "approx_seconds": 80,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-el-ejido",
+        "description": "10:50:25 to 10:51:45 local time on 2 August 2027 in El Ejido (Almería). No accommodation check for this town."
       }
     },
     {
@@ -2446,22 +2446,22 @@
       },
       "properties": {
         "title": "Montejaque · 1 min 20 s",
-        "description": "10:47:28 to 10:48:48 local time on 2 August 2027 in Montejaque (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-montejaque",
+        "start_local": "10:47:28",
+        "end_local": "10:48:48",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Montejaque",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:47:28",
-        "end_local": "10:48:48",
         "approx_seconds": 80,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-montejaque",
+        "description": "10:47:28 to 10:48:48 local time on 2 August 2027 in Montejaque (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -2476,22 +2476,22 @@
       },
       "properties": {
         "title": "Ronda · 1 min 19 s",
-        "description": "10:47:34 to 10:48:53 local time on 2 August 2027 in Ronda (Málaga). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 5. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 18.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-ronda",
+        "start_local": "10:47:34",
+        "end_local": "10:48:53",
+        "hotels_with_a_room": 5,
+        "hotels_checked_on": "2026-12-26",
         "town": "Ronda",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:47:34",
-        "end_local": "10:48:53",
         "approx_seconds": 79,
         "times_read_on": "2026-12-30",
         "checkin": "2027-08-01",
         "checkout": "2027-08-03",
         "adults": 2,
-        "hotels_with_a_room": 5,
-        "hotels_checked_on": "2026-12-26",
         "other_stays": 18,
-        "other_stays_checked_on": "2026-12-25"
+        "other_stays_checked_on": "2026-12-25",
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-ronda",
+        "description": "10:47:34 to 10:48:53 local time on 2 August 2027 in Ronda (Málaga). Hotels within 10 km showing a room on 2026-12-26 for 1 to 3 August 2027 for two adults: 5. Other stays showing a room on 2026-12-25 for 1 to 3 August 2027 for two adults: 18."
       }
     },
     {
@@ -2506,22 +2506,22 @@
       },
       "properties": {
         "title": "Macharaviaya · 1 min 18 s",
-        "description": "10:48:43 to 10:50:01 local time on 2 August 2027 in Macharaviaya (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-macharaviaya",
+        "start_local": "10:48:43",
+        "end_local": "10:50:01",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Macharaviaya",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:48:43",
-        "end_local": "10:50:01",
         "approx_seconds": 78,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-macharaviaya",
+        "description": "10:48:43 to 10:50:01 local time on 2 August 2027 in Macharaviaya (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -2536,22 +2536,22 @@
       },
       "properties": {
         "title": "Totalán · 1 min 13 s",
-        "description": "10:48:40 to 10:49:53 local time on 2 August 2027 in Totalán (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-totalan",
+        "start_local": "10:48:40",
+        "end_local": "10:49:53",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Totalán",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:48:40",
-        "end_local": "10:49:53",
         "approx_seconds": 73,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-totalan",
+        "description": "10:48:40 to 10:49:53 local time on 2 August 2027 in Totalán (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -2566,22 +2566,22 @@
       },
       "properties": {
         "title": "Algarrobo · 1 min 10 s",
-        "description": "10:49:00 to 10:50:10 local time on 2 August 2027 in Algarrobo (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-algarrobo",
+        "start_local": "10:49:00",
+        "end_local": "10:50:10",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Algarrobo",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:49:00",
-        "end_local": "10:50:10",
         "approx_seconds": 70,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-algarrobo",
+        "description": "10:49:00 to 10:50:10 local time on 2 August 2027 in Algarrobo (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -2596,22 +2596,22 @@
       },
       "properties": {
         "title": "Moclinejo · 1 min 7 s",
-        "description": "10:48:46 to 10:49:53 local time on 2 August 2027 in Moclinejo (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-moclinejo",
+        "start_local": "10:48:46",
+        "end_local": "10:49:53",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Moclinejo",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:48:46",
-        "end_local": "10:49:53",
         "approx_seconds": 67,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-moclinejo",
+        "description": "10:48:46 to 10:49:53 local time on 2 August 2027 in Moclinejo (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -2626,22 +2626,22 @@
       },
       "properties": {
         "title": "Iznate · 1 min 3 s",
-        "description": "10:48:53 to 10:49:56 local time on 2 August 2027 in Iznate (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-iznate",
+        "start_local": "10:48:53",
+        "end_local": "10:49:56",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Iznate",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:48:53",
-        "end_local": "10:49:56",
         "approx_seconds": 63,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-iznate",
+        "description": "10:48:53 to 10:49:56 local time on 2 August 2027 in Iznate (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -2656,22 +2656,22 @@
       },
       "properties": {
         "title": "Lújar · 1 min 2 s",
-        "description": "10:49:50 to 10:50:52 local time on 2 August 2027 in Lújar (Granada). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-lujar",
+        "start_local": "10:49:50",
+        "end_local": "10:50:52",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Lújar",
         "province_or_city": "Granada",
         "date": "2027-08-02",
-        "start_local": "10:49:50",
-        "end_local": "10:50:52",
         "approx_seconds": 62,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-lujar",
+        "description": "10:49:50 to 10:50:52 local time on 2 August 2027 in Lújar (Granada). No accommodation check for this town."
       }
     },
     {
@@ -2686,22 +2686,22 @@
       },
       "properties": {
         "title": "Albuñol · 1 min",
-        "description": "10:50:06 to 10:51:06 local time on 2 August 2027 in Albuñol (Granada). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-albunol",
+        "start_local": "10:50:06",
+        "end_local": "10:51:06",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Albuñol",
         "province_or_city": "Granada",
         "date": "2027-08-02",
-        "start_local": "10:50:06",
-        "end_local": "10:51:06",
         "approx_seconds": 60,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-albunol",
+        "description": "10:50:06 to 10:51:06 local time on 2 August 2027 in Albuñol (Granada). No accommodation check for this town."
       }
     },
     {
@@ -2716,22 +2716,22 @@
       },
       "properties": {
         "title": "Molvízar · 1 min",
-        "description": "10:49:36 to 10:50:36 local time on 2 August 2027 in Molvízar (Granada). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-molvizar",
+        "start_local": "10:49:36",
+        "end_local": "10:50:36",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Molvízar",
         "province_or_city": "Granada",
         "date": "2027-08-02",
-        "start_local": "10:49:36",
-        "end_local": "10:50:36",
         "approx_seconds": 60,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-molvizar",
+        "description": "10:49:36 to 10:50:36 local time on 2 August 2027 in Molvízar (Granada). No accommodation check for this town."
       }
     },
     {
@@ -2746,22 +2746,22 @@
       },
       "properties": {
         "title": "Pizarra · 1 min",
-        "description": "10:48:17 to 10:49:17 local time on 2 August 2027 in Pizarra (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-pizarra",
+        "start_local": "10:48:17",
+        "end_local": "10:49:17",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Pizarra",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:48:17",
-        "end_local": "10:49:17",
         "approx_seconds": 60,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-pizarra",
+        "description": "10:48:17 to 10:49:17 local time on 2 August 2027 in Pizarra (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -2776,22 +2776,22 @@
       },
       "properties": {
         "title": "Vélez-Málaga · 57 s",
-        "description": "10:49:02 to 10:49:59 local time on 2 August 2027 in Vélez-Málaga (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-velez-malaga",
+        "start_local": "10:49:02",
+        "end_local": "10:49:59",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Vélez-Málaga",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:49:02",
-        "end_local": "10:49:59",
         "approx_seconds": 57,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-velez-malaga",
+        "description": "10:49:02 to 10:49:59 local time on 2 August 2027 in Vélez-Málaga (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -2806,22 +2806,22 @@
       },
       "properties": {
         "title": "Sorvilán · 54 s",
-        "description": "10:50:04 to 10:50:58 local time on 2 August 2027 in Sorvilán (Granada). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-sorvilan",
+        "start_local": "10:50:04",
+        "end_local": "10:50:58",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Sorvilán",
         "province_or_city": "Granada",
         "date": "2027-08-02",
-        "start_local": "10:50:04",
-        "end_local": "10:50:58",
         "approx_seconds": 54,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-sorvilan",
+        "description": "10:50:04 to 10:50:58 local time on 2 August 2027 in Sorvilán (Granada). No accommodation check for this town."
       }
     },
     {
@@ -2836,22 +2836,22 @@
       },
       "properties": {
         "title": "Polopos · 51 s",
-        "description": "10:50:03 to 10:50:54 local time on 2 August 2027 in Polopos (Granada). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-polopos",
+        "start_local": "10:50:03",
+        "end_local": "10:50:54",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Polopos",
         "province_or_city": "Granada",
         "date": "2027-08-02",
-        "start_local": "10:50:03",
-        "end_local": "10:50:54",
         "approx_seconds": 51,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-polopos",
+        "description": "10:50:03 to 10:50:54 local time on 2 August 2027 in Polopos (Granada). No accommodation check for this town."
       }
     },
     {
@@ -2866,22 +2866,22 @@
       },
       "properties": {
         "title": "Frigiliana · 44 s",
-        "description": "10:49:23 to 10:50:07 local time on 2 August 2027 in Frigiliana (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-frigiliana",
+        "start_local": "10:49:23",
+        "end_local": "10:50:07",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Frigiliana",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:49:23",
-        "end_local": "10:50:07",
         "approx_seconds": 44,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-frigiliana",
+        "description": "10:49:23 to 10:50:07 local time on 2 August 2027 in Frigiliana (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -2896,22 +2896,22 @@
       },
       "properties": {
         "title": "Jete · 44 s",
-        "description": "10:49:40 to 10:50:24 local time on 2 August 2027 in Jete (Granada). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-jete",
+        "start_local": "10:49:40",
+        "end_local": "10:50:24",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Jete",
         "province_or_city": "Granada",
         "date": "2027-08-02",
-        "start_local": "10:49:40",
-        "end_local": "10:50:24",
         "approx_seconds": 44,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-jete",
+        "description": "10:49:40 to 10:50:24 local time on 2 August 2027 in Jete (Granada). No accommodation check for this town."
       }
     },
     {
@@ -2926,22 +2926,22 @@
       },
       "properties": {
         "title": "Benamocarra · 43 s",
-        "description": "10:49:05 to 10:49:48 local time on 2 August 2027 in Benamocarra (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-benamocarra",
+        "start_local": "10:49:05",
+        "end_local": "10:49:48",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Benamocarra",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:49:05",
-        "end_local": "10:49:48",
         "approx_seconds": 43,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-benamocarra",
+        "description": "10:49:05 to 10:49:48 local time on 2 August 2027 in Benamocarra (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -2956,22 +2956,22 @@
       },
       "properties": {
         "title": "Grazalema · 42 s",
-        "description": "10:47:39 to 10:48:21 local time on 2 August 2027 in Grazalema (Cádiz). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-grazalema",
+        "start_local": "10:47:39",
+        "end_local": "10:48:21",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Grazalema",
         "province_or_city": "Cádiz",
         "date": "2027-08-02",
-        "start_local": "10:47:39",
-        "end_local": "10:48:21",
         "approx_seconds": 42,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-grazalema",
+        "description": "10:47:39 to 10:48:21 local time on 2 August 2027 in Grazalema (Cádiz). No accommodation check for this town."
       }
     },
     {
@@ -2986,22 +2986,22 @@
       },
       "properties": {
         "title": "Arcos de la Frontera · 39 s",
-        "description": "10:47:11 to 10:47:50 local time on 2 August 2027 in Arcos de la Frontera (Cádiz). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-arcos-de-la-frontera",
+        "start_local": "10:47:11",
+        "end_local": "10:47:50",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Arcos de la Frontera",
         "province_or_city": "Cádiz",
         "date": "2027-08-02",
-        "start_local": "10:47:11",
-        "end_local": "10:47:50",
         "approx_seconds": 39,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-arcos-de-la-frontera",
+        "description": "10:47:11 to 10:47:50 local time on 2 August 2027 in Arcos de la Frontera (Cádiz). No accommodation check for this town."
       }
     },
     {
@@ -3016,22 +3016,22 @@
       },
       "properties": {
         "title": "Ítrabo · 38 s",
-        "description": "10:49:45 to 10:50:23 local time on 2 August 2027 in Ítrabo (Granada). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-itrabo",
+        "start_local": "10:49:45",
+        "end_local": "10:50:23",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Ítrabo",
         "province_or_city": "Granada",
         "date": "2027-08-02",
-        "start_local": "10:49:45",
-        "end_local": "10:50:23",
         "approx_seconds": 38,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-itrabo",
+        "description": "10:49:45 to 10:50:23 local time on 2 August 2027 in Ítrabo (Granada). No accommodation check for this town."
       }
     },
     {
@@ -3046,22 +3046,22 @@
       },
       "properties": {
         "title": "El Bosque · 37 s",
-        "description": "10:47:33 to 10:48:10 local time on 2 August 2027 in El Bosque (Cádiz). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-el-bosque",
+        "start_local": "10:47:33",
+        "end_local": "10:48:10",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "El Bosque",
         "province_or_city": "Cádiz",
         "date": "2027-08-02",
-        "start_local": "10:47:33",
-        "end_local": "10:48:10",
         "approx_seconds": 37,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-el-bosque",
+        "description": "10:47:33 to 10:48:10 local time on 2 August 2027 in El Bosque (Cádiz). No accommodation check for this town."
       }
     },
     {
@@ -3076,22 +3076,22 @@
       },
       "properties": {
         "title": "Sayalonga · 28 s",
-        "description": "10:49:23 to 10:49:51 local time on 2 August 2027 in Sayalonga (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-sayalonga",
+        "start_local": "10:49:23",
+        "end_local": "10:49:51",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Sayalonga",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:49:23",
-        "end_local": "10:49:51",
         "approx_seconds": 28,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-sayalonga",
+        "description": "10:49:23 to 10:49:51 local time on 2 August 2027 in Sayalonga (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -3106,22 +3106,22 @@
       },
       "properties": {
         "title": "Casarabonela · 15 s",
-        "description": "10:48:30 to 10:48:45 local time on 2 August 2027 in Casarabonela (Málaga). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-casarabonela",
+        "start_local": "10:48:30",
+        "end_local": "10:48:45",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Casarabonela",
         "province_or_city": "Málaga",
         "date": "2027-08-02",
-        "start_local": "10:48:30",
-        "end_local": "10:48:45",
         "approx_seconds": 15,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-casarabonela",
+        "description": "10:48:30 to 10:48:45 local time on 2 August 2027 in Casarabonela (Málaga). No accommodation check for this town."
       }
     },
     {
@@ -3136,22 +3136,22 @@
       },
       "properties": {
         "title": "Rubite · 14 s",
-        "description": "10:50:18 to 10:50:32 local time on 2 August 2027 in Rubite (Granada). No accommodation check for this town.",
-        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-rubite",
+        "start_local": "10:50:18",
+        "end_local": "10:50:32",
+        "hotels_with_a_room": null,
+        "hotels_checked_on": null,
         "town": "Rubite",
         "province_or_city": "Granada",
         "date": "2027-08-02",
-        "start_local": "10:50:18",
-        "end_local": "10:50:32",
         "approx_seconds": 14,
         "times_read_on": "2026-12-30",
         "checkin": null,
         "checkout": null,
         "adults": null,
-        "hotels_with_a_room": null,
-        "hotels_checked_on": null,
         "other_stays": null,
-        "other_stays_checked_on": null
+        "other_stays_checked_on": null,
+        "compare_stays": "https://boutiqo.co/events/solar-eclipse-2027-spain?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=geojson&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-rubite",
+        "description": "10:50:18 to 10:50:32 local time on 2 August 2027 in Rubite (Granada). No accommodation check for this town."
       }
     }
   ]

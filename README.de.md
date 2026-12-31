@@ -2,7 +2,7 @@
 
 Montag, 2. August 2027. Wählen Sie einen Ort, um die Ortszeiten zu sehen und nach einer Unterkunft zu suchen.
 
-[**105 Orte auf der Karte zur Sonnenfinsternis vergleichen**](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=readme-de&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-tarifa)
+[**105 Orte auf der Karte zur Sonnenfinsternis vergleichen**](https://boutiqo.co/de/veranstaltungen/sonnenfinsternis-2027-spanien?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=readme-de&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-tarifa) · [Ort nach Namen auswählen](MUNICIPIOS.md)
 
 Wir haben in 26 Orten nach Hotels gesucht. Ein leeres Feld bedeutet, dass wir dort nicht gesucht haben. Bei einer Null zeigte zum Zeitpunkt der Suche kein Hotel ein freies Zimmer an.
 

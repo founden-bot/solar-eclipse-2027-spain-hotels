@@ -2,7 +2,7 @@
 
 Lundi 2 août 2027. Choisissez une commune pour voir les horaires locaux et chercher un hébergement.
 
-[**Comparer 105 communes sur la carte de l’éclipse**](https://boutiqo.co/fr/evenements/eclipse-solaire-2027-espagne?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=readme-fr&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-tarifa)
+[**Comparer 105 communes sur la carte de l’éclipse**](https://boutiqo.co/fr/evenements/eclipse-solaire-2027-espagne?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=readme-fr&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-tarifa) · [Choisir une commune par nom](MUNICIPIOS.md)
 
 Nous avons vérifié les hôtels dans 26 communes. Une case vide indique une commune non vérifiée. Un zéro signifie qu’aucun hôtel n’affichait de chambre libre lors du relevé.
 

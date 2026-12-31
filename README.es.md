@@ -2,7 +2,7 @@
 
 Lunes 2 de agosto de 2027. Elige una localidad para ver el horario del eclipse y buscar alojamiento.
 
-[**Compara 105 municipios en el mapa del eclipse**](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=readme-es&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-tarifa)
+[**Compara 105 municipios en el mapa del eclipse**](https://boutiqo.co/es/eventos/eclipse-solar-2027-espana?utm_source=github&utm_medium=referral&utm_campaign=eclipse-2027-map&utm_content=readme-es&view=totality&checkin=2027-08-01&checkout=2027-08-03&adults=2#prices-tarifa) · [Buscar un municipio por nombre](MUNICIPIOS.md)
 
 Consultamos hoteles en 26 municipios. Una casilla vacía indica que no hicimos la consulta. Un cero indica que en ese momento ningún hotel mostraba habitaciones disponibles.
 
