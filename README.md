@@ -10,7 +10,7 @@ We checked hotels in 26 towns. A blank means we did not check. Zero means no hot
 
 © Instituto Geográfico Nacional de España (ign.es, 2025) · Boutiqo · CC BY 4.0
 
-**On 26 December 2026 we found 73 hotels with a room for two from 1 to 3 August (72 on 23 December), in 17 of 26 towns. No hotel showed a room in the other 9 towns.** These towns with hotel availability at the time get more than three minutes of totality. The figures in brackets count hotels. Tarifa (1), Barbate (1), Vejer de la Frontera (1), Conil de la Frontera (1), Estepona (3), Chiclana de la Frontera (2), Marbella (1), Fuengirola (2). On 25 December 2026 we also found 921 apartments, holiday homes and guest houses.
+**On 26 December 2026 we found 73 hotels with a room for two from 1 to 3 August (72 on 23 December), in 17 of 26 towns. No hotel showed a room in the other 9 towns.** These towns with hotel availability at the time get more than three minutes of totality. In brackets the hotels that had one. Tarifa (Cortijo Las Piñas); Barbate (Hotel Boutique Zahara, Zahara de los Atunes); Vejer de la Frontera (Hotel Boutique V); Conil de la Frontera (Hotel Antantie); Estepona (Hotel Boutique Casa Veracruz, Exe Estepona Thalasso & Spa, Royal Suites Estepona by Croma); Chiclana de la Frontera (Crisol Chiclana, Hotel Balneario de Chiclana); Marbella (Cortijo Boutique Marbella); Fuengirola (Hotel Angela, Ilunion Fuengirola). On 25 December 2026 we also found 921 apartments, holiday homes and guest houses.
 
 Made by Boutiqo (https://boutiqo.co), a comparison site for small hotels in Europe, from its own checks. How we checked is at the end.
 
