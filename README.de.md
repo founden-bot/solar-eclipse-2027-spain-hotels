@@ -10,7 +10,7 @@ Wir haben in 26 Orten nach Hotels gesucht. Ein leeres Feld bedeutet, dass wir do
 
 © Instituto Geográfico Nacional de España (ign.es, 2025) · Boutiqo · CC BY 4.0
 
-**Am 26. Dezember 2026 zeigten 73 Hotels in 17 von 26 Orten freie Zimmer für den 1. bis 3. August. In den übrigen 9 Orten fanden wir kein freies Hotelzimmer.** In diesen Orten mit freien Hotelzimmern dauert die totale Phase über drei Minuten. In Klammern steht die Zahl der Hotels. Tarifa (1), Barbate (1), Vejer de la Frontera (1), Conil de la Frontera (1), Estepona (3), Chiclana de la Frontera (2), Marbella (1), Fuengirola (2). Am 25. Dezember 2026 fanden wir außerdem 921 Ferienwohnungen, Ferienhäuser und Pensionen.
+**Am 26. Dezember 2026 zeigten 73 Hotels in 17 von 26 Orten freie Zimmer für den 1. bis 3. August. In den übrigen 9 Orten fanden wir kein freies Hotelzimmer.** In diesen Orten mit freien Hotelzimmern dauert die totale Phase über drei Minuten. In Klammern stehen die Hotels, die eines hatten. Tarifa (Cortijo Las Piñas); Barbate (Hotel Boutique Zahara, Zahara de los Atunes); Vejer de la Frontera (Hotel Boutique V); Conil de la Frontera (Hotel Antantie); Estepona (Hotel Boutique Casa Veracruz, Exe Estepona Thalasso & Spa, Royal Suites Estepona by Croma); Chiclana de la Frontera (Crisol Chiclana, Hotel Balneario de Chiclana); Marbella (Cortijo Boutique Marbella); Fuengirola (Hotel Angela, Ilunion Fuengirola). Am 25. Dezember 2026 fanden wir außerdem 921 Ferienwohnungen, Ferienhäuser und Pensionen.
 
 Zusammengestellt von Boutiqo (https://boutiqo.co), einer Vergleichsseite für kleine Hotels in Europa, aus eigenen Prüfungen. Wie wir nachgesehen haben, steht am Ende.
 
