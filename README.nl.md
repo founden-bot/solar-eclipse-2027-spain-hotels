@@ -10,7 +10,7 @@ We zochten in 26 plaatsen naar hotels. Een leeg veld betekent dat we daar niet h
 
 © Instituto Geográfico Nacional de España (ign.es, 2025) · Boutiqo · CC BY 4.0
 
-**Op 26 december 2026 vonden we in 17 van de 26 plaatsen in totaal 73 hotels met een kamer voor twee van 1 tot 3 augustus. In de andere 9 plaatsen vonden we toen geen vrije hotelkamer.** In deze plaatsen met vrije hotelkamers duurt de totale verduistering langer dan drie minuten. Het aantal hotels staat tussen haakjes. Tarifa (1), Barbate (1), Vejer de la Frontera (1), Conil de la Frontera (1), Estepona (3), Chiclana de la Frontera (2), Marbella (1), Fuengirola (2). Op 25 december 2026 vonden we ook 921 appartementen, vakantiehuizen en pensions.
+**Op 26 december 2026 vonden we in 17 van de 26 plaatsen in totaal 73 hotels met een kamer voor twee van 1 tot 3 augustus. In de andere 9 plaatsen vonden we toen geen vrije hotelkamer.** In deze plaatsen met vrije hotelkamers duurt de totale verduistering langer dan drie minuten. Tussen haakjes staan de hotels die er een hadden. Tarifa (Cortijo Las Piñas); Barbate (Hotel Boutique Zahara, Zahara de los Atunes); Vejer de la Frontera (Hotel Boutique V); Conil de la Frontera (Hotel Antantie); Estepona (Hotel Boutique Casa Veracruz, Exe Estepona Thalasso & Spa, Royal Suites Estepona by Croma); Chiclana de la Frontera (Crisol Chiclana, Hotel Balneario de Chiclana); Marbella (Cortijo Boutique Marbella); Fuengirola (Hotel Angela, Ilunion Fuengirola). Op 25 december 2026 vonden we ook 921 appartementen, vakantiehuizen en pensions.
 
 Gemaakt door Boutiqo (https://boutiqo.co), een vergelijkingssite voor kleine hotels in Europa, op basis van eigen controles. Hoe we hebben gekeken, staat onderaan.
 
